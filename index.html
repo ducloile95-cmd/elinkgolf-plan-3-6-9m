@@ -1,0 +1,1460 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elink Golf: Infographic Kế hoạch Branding &amp; Marketing 3-6-9 Tháng (Mindmap)</title>
+  <meta name="description" content="Infographic tương tác kèm Mindmap chiến lược 9 tháng chuẩn hóa thương hiệu, phân công RACI, 17 bước thực hiện và KPI 4 cột mốc cho Elink Golf (12/2026)." />
+  <meta property="og:title" content="Elink Golf: Infographic Kế hoạch Branding &amp; Marketing 3-6-9 Tháng" />
+  <meta property="og:description" content="Lộ trình nâng điểm thương hiệu từ 4.1 lên >= 8.0/10 qua 17 bước, bảng RACI 6 vai trò và Mindmap tương tác." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ducloile95-cmd.github.io/elinkgolf-plan-3-6-9m/" />
+  <meta property="og:image" content="https://ducloile95-cmd.github.io/elinkgolf-plan-3-6-9m/hero-plan.jpg" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body {
+      background-color: #f5f7f5;
+      color: #0f172a;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+    .reveal-section {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1), transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal-section.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .mm-node { transition: opacity 0.2s ease, transform 0.2s ease; cursor: pointer; }
+    .mm-branch { transition: opacity 0.2s ease, stroke-width 0.2s ease; }
+    .mm-dim { opacity: 0.22 !important; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .reveal-section { opacity: 1; transform: none; transition: none; }
+      .mm-node, .mm-branch { transition: none; }
+    }
+    @media print {
+      body { background-color: #ffffff; }
+      .no-print { display: none !important; }
+      .reveal-section { opacity: 1 !important; transform: none !important; break-inside: avoid; }
+      .roadmap-card { display: flex !important; break-inside: avoid; }
+      .mm-dim { opacity: 1 !important; }
+    }
+  </style>
+</head>
+<body class="antialiased bg-[#f5f7f5] text-[#0f172a]">
+
+  <!-- Single-line Sticky Header (<= 64px) -->
+  <header class="sticky top-0 z-40 h-16 bg-[#f5f7f5]/95 backdrop-blur border-b border-[#d9e2dc] no-print">
+    <div class="max-w-[1320px] mx-auto h-full px-4 sm:px-6 flex items-center justify-between gap-4">
+      <a href="#top" class="flex items-center gap-3 min-w-0">
+        <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-[#0f5132] text-white font-bold text-sm tracking-tight shrink-0">EG</span>
+        <span class="font-semibold text-sm sm:text-base tracking-tight text-[#0f172a] truncate">ElinkGolf: Kế hoạch 3-6-9 Tháng</span>
+      </a>
+      <nav class="hidden lg:flex items-center gap-6 text-sm text-[#475569]">
+        <a href="#mindmap" class="hover:text-[#0f5132] transition-colors whitespace-nowrap">Mindmap</a>
+        <a href="#brand" class="hover:text-[#0f5132] transition-colors whitespace-nowrap">Chuẩn Branding</a>
+        <a href="#team" class="hover:text-[#0f5132] transition-colors whitespace-nowrap">Phân việc RACI</a>
+        <a href="#roadmap" class="hover:text-[#0f5132] transition-colors whitespace-nowrap">17 Bước thực hiện</a>
+        <a href="#kpi" class="hover:text-[#0f5132] transition-colors whitespace-nowrap">KPI &amp; Ngân sách</a>
+      </nav>
+      <button type="button" onclick="window.print()" class="inline-flex items-center justify-center px-3.5 py-2 rounded-lg bg-[#0f5132] text-white text-xs sm:text-sm font-medium hover:bg-[#0c3b24] active:scale-[0.98] transition-all whitespace-nowrap shrink-0 cursor-pointer">
+        In / Lưu PDF
+      </button>
+    </div>
+  </header>
+
+  <main id="top" class="max-w-[1320px] mx-auto px-4 sm:px-6 pb-16">
+
+    <!-- 1. ASYMMETRIC SPLIT HERO (Fits initial viewport, max 4 text elements, single eyebrow) -->
+    <section class="pt-8 pb-10 lg:pt-12 lg:pb-12 border-b border-[#d9e2dc]">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+        <div class="lg:col-span-6 space-y-5">
+          <p class="text-[11px] font-mono uppercase tracking-[0.18em] text-[#0f5132] font-semibold">
+            KẾ HOẠCH BRANDING &amp; MARKETING 3-6-9 THÁNG | 17/12/2026
+          </p>
+          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight leading-[1.12] text-[#0f172a]">
+            Lộ trình chuẩn hóa thương hiệu &amp; tăng trưởng 9 tháng
+          </h1>
+          <p class="text-base text-[#475569] leading-relaxed max-w-[52ch]">
+            Sửa gọn nền tảng số trong 3 tháng đầu, tăng tốc khách Hàn và giải B2B ở quý II, mở rộng hệ sinh thái quý III.
+          </p>
+          <div class="pt-1">
+            <a href="#mindmap" class="inline-flex items-center justify-center px-5 py-2.5 rounded-lg bg-[#0f5132] text-white text-sm font-medium hover:bg-[#0c3b24] active:scale-[0.98] transition-all whitespace-nowrap">
+              Khám phá Mindmap
+            </a>
+          </div>
+        </div>
+        <div class="lg:col-span-6">
+          <div class="rounded-xl overflow-hidden border border-[#d9e2dc] bg-[#e5ece6]">
+            <img src="./hero-plan.jpg" alt="Khu phát bóng sân golf giữa núi đá vôi Việt Nam vào buổi sáng" class="w-full aspect-[16/10] object-cover block" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEDICATED 4-MILESTONE SCORE STRIP & GOLDEN RULE (Strictly below hero) -->
+    <section class="py-7 border-b border-[#d9e2dc] reveal-section">
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-4">
+        <div class="bg-white border border-[#d9e2dc] rounded-xl p-4 sm:p-5">
+          <div class="text-xs text-[#475569] font-medium">Hiện trạng (12/2026)</div>
+          <div class="mt-1.5 text-2xl sm:text-3xl font-bold tabular-nums text-[#991b1b]">4.1 / 10</div>
+          <div class="mt-1 text-xs text-[#475569]">Phân mảnh pháp nhân, web, social</div>
+        </div>
+        <div class="bg-white border border-[#d9e2dc] rounded-xl p-4 sm:p-5">
+          <div class="text-xs text-[#475569] font-medium">Mục tiêu Tháng 3 (Cuối Q1)</div>
+          <div class="mt-1.5 text-2xl sm:text-3xl font-bold tabular-nums text-[#0f172a]">6.3 / 10</div>
+          <div class="mt-1 text-xs text-[#475569]">Sạch lỗi web, chuẩn 1 Brand Kit</div>
+        </div>
+        <div class="bg-white border border-[#d9e2dc] rounded-xl p-4 sm:p-5">
+          <div class="text-xs text-[#475569] font-medium">Mục tiêu Tháng 6 (Cuối Q2)</div>
+          <div class="mt-1.5 text-2xl sm:text-3xl font-bold tabular-nums text-[#0f5132]">7.4 / 10</div>
+          <div class="mt-1 text-xs text-[#475569]">Đẩy mạnh ngách Hàn, B2B &amp; KOC</div>
+        </div>
+        <div class="bg-[#eaf3ed] border border-[#a7d7b8] rounded-xl p-4 sm:p-5">
+          <div class="text-xs text-[#0f5132] font-semibold">Mục tiêu Tháng 9 (Cuối Q3)</div>
+          <div class="mt-1.5 text-2xl sm:text-3xl font-bold tabular-nums text-[#0f5132]">&gt;= 8.0 / 10</div>
+          <div class="mt-1 text-xs text-[#1e3a2a]">Giải đấu riêng &amp; CRM giữ khách</div>
+        </div>
+      </div>
+
+      <div class="bg-white border border-[#d9e2dc] border-l-4 border-l-[#0f5132] rounded-xl p-4 text-xs sm:text-sm text-[#334155]">
+        <strong class="text-[#0f5132]">Nguyên tắc thực thi cốt lõi:</strong> Trong 30 ngày đầu không đốt tiền chạy quảng cáo khi website và đầu mối liên hệ còn rò rỉ (trộn 2 công ty, 2 tên miền, 3 trang Facebook, 7+ hotline, trang /dat-tee-time trống, nút chuyển ngữ lỗi JS, thiếu MST và Bộ Công Thương). Dọn sạch và chuẩn hóa trước (Tháng 1-3), tăng tốc bán hàng sau (Tháng 4-9).
+      </div>
+    </section>
+
+    <!-- 2. INTERACTIVE SVG STRATEGIC MINDMAP -->
+    <section id="mindmap" class="py-12 border-b border-[#d9e2dc] reveal-section">
+      <div class="mb-6 space-y-2 max-w-[65ch]">
+        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-[#0f172a]">Mindmap Chiến lược 9 Tháng (Tương tác)</h2>
+        <p class="text-sm sm:text-base text-[#475569]">
+          Bấm vào từng nhánh hoặc từng ô trên sơ đồ để xem nhanh việc cần làm, người phụ trách và kết quả cần đạt ở ô giải thích bên dưới.
+        </p>
+      </div>
+
+      <!-- Mindmap Toolbar -->
+      <div class="flex flex-wrap items-center justify-between gap-3 mb-4 no-print">
+        <div class="flex flex-wrap gap-2" role="group" aria-label="Lọc cụm nhánh Mindmap">
+          <button type="button" data-cluster="all" class="mm-cluster-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium bg-[#0f5132] text-white cursor-pointer">Toàn cảnh (6 nhánh)</button>
+          <button type="button" data-cluster="foundation" class="mm-cluster-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium bg-white border border-[#d9e2dc] text-[#334155] hover:border-[#0f5132] cursor-pointer">Thương hiệu &amp; Đội ngũ</button>
+          <button type="button" data-cluster="phase123" class="mm-cluster-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium bg-white border border-[#d9e2dc] text-[#334155] hover:border-[#0f5132] cursor-pointer">Lộ trình 0-6 Tháng</button>
+          <button type="button" data-cluster="phase4kpi" class="mm-cluster-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium bg-white border border-[#d9e2dc] text-[#334155] hover:border-[#0f5132] cursor-pointer">Mở rộng 6-9 Tháng &amp; KPI</button>
+        </div>
+        <div class="flex items-center gap-1.5 bg-white border border-[#d9e2dc] rounded-lg p-1">
+          <button type="button" id="mm-zoom-out" class="px-2.5 py-1 rounded-md text-xs font-semibold text-[#334155] hover:bg-[#f1f5f9] cursor-pointer" aria-label="Thu nhỏ Mindmap">-</button>
+          <span id="mm-zoom-label" class="px-2 text-xs font-mono tabular-nums text-[#0f172a]">100%</span>
+          <button type="button" id="mm-zoom-in" class="px-2.5 py-1 rounded-md text-xs font-semibold text-[#334155] hover:bg-[#f1f5f9] cursor-pointer" aria-label="Phóng to Mindmap">+</button>
+          <button type="button" id="mm-zoom-reset" class="px-2.5 py-1 rounded-md text-xs font-medium text-[#0f5132] hover:bg-[#eaf3ed] cursor-pointer">Đặt lại</button>
+        </div>
+      </div>
+
+      <!-- Mindmap Canvas -->
+      <div class="bg-white border border-[#d9e2dc] rounded-xl p-3 sm:p-5 overflow-x-auto">
+        <div id="mm-zoom-wrap" class="min-w-[920px] transition-transform duration-200 origin-top-left">
+          <svg id="mindmap-svg" viewBox="0 0 1280 680" class="w-full h-auto block" role="img" aria-label="Sơ đồ tư duy kế hoạch Branding và Marketing 9 tháng cho Elink Golf">
+            <!-- LEFT BRANCH CONNECTORS (Root 640,340 -> Left Hubs 390 -> Left Leaves 245) -->
+            <!-- Branch 1: Chuẩn hóa Thương hiệu (y=115) -->
+            <path class="mm-branch" data-branch="b1" d="M535,322 C475,322 465,115 415,115" fill="none" stroke="#0f5132" stroke-width="2.6" />
+            <path class="mm-branch" data-branch="b1" d="M275,115 C245,115 245,55 215,55" fill="none" stroke="#64748b" stroke-width="1.6" />
+            <path class="mm-branch" data-branch="b1" d="M275,115 C245,115 245,115 215,115" fill="none" stroke="#64748b" stroke-width="1.6" />
+            <path class="mm-branch" data-branch="b1" d="M275,115 C245,115 245,175 215,175" fill="none" stroke="#64748b" stroke-width="1.6" />
+
+            <!-- Branch 2: Đội ngũ & Phân việc (y=340) -->
+            <path class="mm-branch" data-branch="b2" d="M525,340 C475,340 465,340 415,340" fill="none" stroke="#0f5132" stroke-width="2.6" />
+            <path class="mm-branch" data-branch="b2" d="M275,340 C245,340 245,280 215,280" fill="none" stroke="#64748b" stroke-width="1.6" />
+            <path class="mm-branch" data-branch="b2" d="M275,340 C245,340 245,340 215,340" fill="none" stroke="#64748b" stroke-width="1.6" />
+            <path class="mm-branch" data-branch="b2" d="M275,340 C245,340 245,400 215,400" fill="none" stroke="#64748b" stroke-width="1.6" />
+
+            <!-- Branch 3: Giai đoạn 1-2 / Tháng 1-3 (y=565) -->
+            <path class="mm-branch" data-branch="b3" d="M535,358 C475,358 465,565 415,565" fill="none" stroke="#0f5132" stroke-width="2.6" />
+            <path class="mm-branch" data-branch="b3" d="M275,565 C245,565 245,505 215,505" fill="none" stroke="#64748b" stroke-width="1.6" />
+            <path class="mm-branch" data-branch="b3" d="M275,565 C245,565 245,565 215,565" fill="none" stroke="#64748b" stroke-width="1.6" />
+            <path class="mm-branch" data-branch="b3" d="M275,565 C245,565 245,625 215,625" fill="none" stroke="#64748b" stroke-width="1.6" />
+
+            <!-- RIGHT BRANCH CONNECTORS (Root 640,340 -> Right Hubs 865 -> Right Leaves 1065) -->
+            <!-- Branch 4: Giai đoạn 3 / Tháng 4-6 (y=115) -->
+            <path class="mm-branch" data-branch="b4" d="M745,322 C805,322 815,115 865,115" fill="none" stroke="#0f5132" stroke-width="2.6" />
+            <path class="mm-branch" data-branch="b4" d="M1005,115 C1035,115 1035,55 1065,55" fill="none" stroke="#64748b" stroke-width="1.6" />
+            <path class="mm-branch" data-branch="b4" d="M1005,115 C1035,115 1035,115 1065,115" fill="none" stroke="#64748b" stroke-width="1.6" />
+            <path class="mm-branch" data-branch="b4" d="M1005,115 C1035,115 1035,175 1065,175" fill="none" stroke="#64748b" stroke-width="1.6" />
+
+            <!-- Branch 5: Giai đoạn 4 / Tháng 7-9 (y=340) -->
+            <path class="mm-branch" data-branch="b5" d="M755,340 C805,340 815,340 865,340" fill="none" stroke="#0f5132" stroke-width="2.6" />
+            <path class="mm-branch" data-branch="b5" d="M1005,340 C1035,340 1035,280 1065,280" fill="none" stroke="#64748b" stroke-width="1.6" />
+            <path class="mm-branch" data-branch="b5" d="M1005,340 C1035,340 1035,340 1065,340" fill="none" stroke="#64748b" stroke-width="1.6" />
+            <path class="mm-branch" data-branch="b5" d="M1005,340 C1035,340 1035,400 1065,400" fill="none" stroke="#64748b" stroke-width="1.6" />
+
+            <!-- Branch 6: KPI, Ngân sách & Vận hành (y=565) -->
+            <path class="mm-branch" data-branch="b6" d="M745,358 C805,358 815,565 865,565" fill="none" stroke="#0f5132" stroke-width="2.6" />
+            <path class="mm-branch" data-branch="b6" d="M1005,565 C1035,565 1035,505 1065,505" fill="none" stroke="#64748b" stroke-width="1.6" />
+            <path class="mm-branch" data-branch="b6" d="M1005,565 C1035,565 1035,565 1065,565" fill="none" stroke="#64748b" stroke-width="1.6" />
+            <path class="mm-branch" data-branch="b6" d="M1005,565 C1035,565 1035,625 1065,625" fill="none" stroke="#64748b" stroke-width="1.6" />
+
+            <!-- CENTER ROOT NODE -->
+            <g class="mm-node" data-node="root" data-branch="all">
+              <rect x="525" y="294" width="230" height="92" rx="14" fill="#0f5132" stroke="#0c3b24" stroke-width="2" />
+              <text x="640" y="328" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">KẾ HOẠCH ELINKGOLF</text>
+              <text x="640" y="348" text-anchor="middle" fill="#bbf7d0" font-size="12" font-weight="600">9 THÁNG | 17 BƯỚC</text>
+              <text x="640" y="368" text-anchor="middle" fill="#fde047" font-size="12" font-weight="700">Mục tiêu: 4.1 -&gt; 8.0 / 10</text>
+            </g>
+
+            <!-- BRANCH 1 HUB & LEAVES (Left Top) -->
+            <g class="mm-node" data-node="b1" data-branch="b1">
+              <rect x="275" y="87" width="140" height="56" rx="10" fill="#eaf3ed" stroke="#0f5132" stroke-width="1.8" />
+              <text x="345" y="111" text-anchor="middle" fill="#0f5132" font-size="12.5" font-weight="700">1. Chuẩn hóa Brand</text>
+              <text x="345" y="129" text-anchor="middle" fill="#334155" font-size="12">1 tên, 1 đầu mối</text>
+            </g>
+            <g class="mm-node" data-node="b1_1" data-branch="b1">
+              <rect x="15" y="35" width="200" height="40" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4" />
+              <text x="115" y="59" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="600">ElinkGolf + 3 mảng dịch vụ</text>
+            </g>
+            <g class="mm-node" data-node="b1_2" data-branch="b1">
+              <rect x="15" y="95" width="200" height="40" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4" />
+              <text x="115" y="119" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="600">Thống nhất 2 pháp nhân &amp; BCT</text>
+            </g>
+            <g class="mm-node" data-node="b1_3" data-branch="b1">
+              <rect x="15" y="155" width="200" height="40" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4" />
+              <text x="115" y="179" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="600">Gom 1 Web, 1 FB, 1 Zalo OA</text>
+            </g>
+
+            <!-- BRANCH 2 HUB & LEAVES (Left Mid) -->
+            <g class="mm-node" data-node="b2" data-branch="b2">
+              <rect x="275" y="312" width="140" height="56" rx="10" fill="#eaf3ed" stroke="#0f5132" stroke-width="1.8" />
+              <text x="345" y="336" text-anchor="middle" fill="#0f5132" font-size="12.5" font-weight="700">2. Đội ngũ &amp; RACI</text>
+              <text x="345" y="354" text-anchor="middle" fill="#334155" font-size="12">6 vai trò rõ việc</text>
+            </g>
+            <g class="mm-node" data-node="b2_1" data-branch="b2">
+              <rect x="15" y="260" width="200" height="40" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4" />
+              <text x="115" y="284" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="600">BOD duyệt | MKT Lead giữ nhịp</text>
+            </g>
+            <g class="mm-node" data-node="b2_2" data-branch="b2">
+              <rect x="15" y="320" width="200" height="40" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4" />
+              <text x="115" y="344" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="600">Content, Design, Web làm sản phẩm</text>
+            </g>
+            <g class="mm-node" data-node="b2_3" data-branch="b2">
+              <rect x="15" y="380" width="200" height="40" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4" />
+              <text x="115" y="404" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="600">Sales cấp giá &amp; chốt đơn 5 phút</text>
+            </g>
+
+            <!-- BRANCH 3 HUB & LEAVES (Left Bottom) -->
+            <g class="mm-node" data-node="b3" data-branch="b3">
+              <rect x="275" y="537" width="140" height="56" rx="10" fill="#eaf3ed" stroke="#0f5132" stroke-width="1.8" />
+              <text x="345" y="561" text-anchor="middle" fill="#0f5132" font-size="12.5" font-weight="700">3. Tháng 1-3 (GĐ 1-2)</text>
+              <text x="345" y="579" text-anchor="middle" fill="#334155" font-size="12">Bước 1.1 đến Bước 8</text>
+            </g>
+            <g class="mm-node" data-node="b3_1" data-branch="b3">
+              <rect x="15" y="485" width="200" height="40" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4" />
+              <text x="115" y="509" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="600">T1: Sửa 404, sai giá, mobile, GA4</text>
+            </g>
+            <g class="mm-node" data-node="b3_2" data-branch="b3">
+              <rect x="15" y="545" width="200" height="40" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4" />
+              <text x="115" y="569" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="600">T2: Bộ lọc 64 sân &amp; bảng giá HTML</text>
+            </g>
+            <g class="mm-node" data-node="b3_3" data-branch="b3">
+              <rect x="15" y="605" width="200" height="40" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4" />
+              <text x="115" y="629" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="600">T3: EN/KO thật &amp; 3 video TikTok/tuần</text>
+            </g>
+
+            <!-- BRANCH 4 HUB & LEAVES (Right Top) -->
+            <g class="mm-node" data-node="b4" data-branch="b4">
+              <rect x="865" y="87" width="140" height="56" rx="10" fill="#eaf3ed" stroke="#0f5132" stroke-width="1.8" />
+              <text x="935" y="111" text-anchor="middle" fill="#0f5132" font-size="12.5" font-weight="700">4. Tháng 4-6 (GĐ 3)</text>
+              <text x="935" y="129" text-anchor="middle" fill="#334155" font-size="12">Bước 9 đến Bước 12</text>
+            </g>
+            <g class="mm-node" data-node="b4_1" data-branch="b4">
+              <rect x="1065" y="35" width="200" height="40" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4" />
+              <text x="1165" y="59" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="600">Media Kit B2B &amp; Ngách KOCHAM</text>
+            </g>
+            <g class="mm-node" data-node="b4_2" data-branch="b4">
+              <rect x="1065" y="95" width="200" height="40" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4" />
+              <text x="1165" y="119" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="600">Đóng gói Tour Outbound &amp; Khách sạn</text>
+            </g>
+            <g class="mm-node" data-node="b4_3" data-branch="b4">
+              <rect x="1065" y="155" width="200" height="40" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4" />
+              <text x="1165" y="179" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="600">Zalo Loyalty Flight 4 &amp; KOC / Ads</text>
+            </g>
+
+            <!-- BRANCH 5 HUB & LEAVES (Right Mid) -->
+            <g class="mm-node" data-node="b5" data-branch="b5">
+              <rect x="865" y="312" width="140" height="56" rx="10" fill="#eaf3ed" stroke="#0f5132" stroke-width="1.8" />
+              <text x="935" y="336" text-anchor="middle" fill="#0f5132" font-size="12.5" font-weight="700">5. Tháng 7-9 (GĐ 4)</text>
+              <text x="935" y="354" text-anchor="middle" fill="#334155" font-size="12">Bước 13 đến Bước 17</text>
+            </g>
+            <g class="mm-node" data-node="b5_1" data-branch="b5">
+              <rect x="1065" y="260" width="200" height="40" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4" />
+              <text x="1165" y="284" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="600">Giải ElinkGolf x KOCHAM Cup</text>
+            </g>
+            <g class="mm-node" data-node="b5_2" data-branch="b5">
+              <rect x="1065" y="320" width="200" height="40" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4" />
+              <text x="1165" y="344" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="600">Gói hợp đồng năm &amp; CRM tự động</text>
+            </g>
+            <g class="mm-node" data-node="b5_3" data-branch="b5">
+              <rect x="1065" y="380" width="200" height="40" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4" />
+              <text x="1165" y="404" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="600">Scale Ads 3 ngôn ngữ &amp; Audit lần 2</text>
+            </g>
+
+            <!-- BRANCH 6 HUB & LEAVES (Right Bottom) -->
+            <g class="mm-node" data-node="b6" data-branch="b6">
+              <rect x="865" y="537" width="140" height="56" rx="10" fill="#eaf3ed" stroke="#0f5132" stroke-width="1.8" />
+              <text x="935" y="561" text-anchor="middle" fill="#0f5132" font-size="12.5" font-weight="700">6. KPI &amp; Vận hành</text>
+              <text x="935" y="579" text-anchor="middle" fill="#334155" font-size="12">Đo lường 4 cột mốc</text>
+            </g>
+            <g class="mm-node" data-node="b6_1" data-branch="b6">
+              <rect x="1065" y="485" width="200" height="40" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4" />
+              <text x="1165" y="509" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="600">8K FB | 8K TikTok | 3K Zalo OA</text>
+            </g>
+            <g class="mm-node" data-node="b6_2" data-branch="b6">
+              <rect x="1065" y="545" width="200" height="40" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4" />
+              <text x="1165" y="569" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="600">Chuyển ngân sách từ Web sang Ads</text>
+            </g>
+            <g class="mm-node" data-node="b6_3" data-branch="b6">
+              <rect x="1065" y="605" width="200" height="40" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4" />
+              <text x="1165" y="629" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="600">Họp tuần 30p, tháng ngày 01, quý</text>
+            </g>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Live Mindmap Node Inspector -->
+      <div class="mt-4 bg-[#eaf3ed] border border-[#a7d7b8] rounded-xl p-4 sm:p-5 flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div class="space-y-1.5 max-w-[78ch]">
+          <div class="text-xs font-semibold text-[#0f5132]" id="mm-info-tag">NÚT ĐANG CHỌN: TOÀN CẢNH KẾ HOẠCH 9 THÁNG</div>
+          <h3 class="text-base sm:text-lg font-bold text-[#0f172a]" id="mm-info-title">Lộ trình đưa ElinkGolf từ 4.1/10 lên &gt;= 8.0/10 trong 17 bước cụ thể</h3>
+          <p class="text-xs sm:text-sm text-[#334155] leading-relaxed" id="mm-info-body">
+            Bắt đầu bằng 30 ngày dọn dẹp 7+ số điện thoại, 3 trang Facebook và lỗi web; tiếp nối bằng nâng cấp bộ lọc đặt sân, bảng giá HTML, đa ngôn ngữ Anh/Hàn, video TikTok ở Tháng 2-3; đẩy mạnh khách Hàn (KOCHAM) và giải đấu B2B ở Tháng 4-6; và chốt bằng giải đấu thương hiệu + CRM tự động ở Tháng 7-9.
+          </p>
+        </div>
+        <a id="mm-info-link" href="#roadmap" class="inline-flex items-center justify-center px-4 py-2 rounded-lg bg-[#0f5132] text-white text-xs sm:text-sm font-medium hover:bg-[#0c3b24] whitespace-nowrap shrink-0">
+          Đi tới phần chi tiết
+        </a>
+      </div>
+    </section>
+
+    <!-- 3. BRAND ARCHITECTURE & 6 UNIFIED CHANNELS -->
+    <section id="brand" class="py-12 border-b border-[#d9e2dc] reveal-section">
+      <div class="mb-8 space-y-2 max-w-[65ch]">
+        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-[#0f172a]">Chuẩn hóa Thương hiệu &amp; 6 Đầu mối Duy nhất</h2>
+        <p class="text-sm sm:text-base text-[#475569]">
+          Ban Giám đốc và Marketing cần chốt 4 quyết định nền tảng ngay trong Tuần 1 để chấm dứt tình trạng khách hàng bị rối tên gọi và số điện thoại.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Left: 1 Master Brand + 3 Service Lines + Legal Standard -->
+        <div class="lg:col-span-5 bg-white border border-[#d9e2dc] rounded-xl p-5 sm:p-6 space-y-5">
+          <div>
+            <div class="text-xs font-semibold text-[#0f5132]">MÔ HÌNH 1 THƯƠNG HIỆU MẸ + 3 MẢNG DỊCH VỤ</div>
+            <h3 class="text-xl font-bold text-[#0f172a] mt-1">Thương hiệu mẹ: ElinkGolf</h3>
+            <p class="text-xs sm:text-sm text-[#475569] mt-1">Viết thống nhất là ElinkGolf (không gạch nối lúc có lúc không). Giữ logo xanh lục #0f5132 và vàng gold chỉnh lại độ sắc nét.</p>
+          </div>
+
+          <div class="space-y-2.5 text-sm">
+            <div class="p-3 rounded-lg bg-[#f5f7f5] border border-[#e2e8f0]">
+              <strong class="text-[#0f5132]">1. ElinkGolf Booking:</strong> Đặt tee-time lẻ/nhóm, giờ vàng, đèn đêm toàn quốc &amp; Bangkok.
+            </div>
+            <div class="p-3 rounded-lg bg-[#f5f7f5] border border-[#e2e8f0]">
+              <strong class="text-[#0f5132]">2. ElinkGolf Travel:</strong> Tour Golf, Combo Stay &amp; Play, Khách sạn và Tour Outbound.
+            </div>
+            <div class="p-3 rounded-lg bg-[#f5f7f5] border border-[#e2e8f0]">
+              <strong class="text-[#0f5132]">3. ElinkGolf Events:</strong> Tổ chức giải đấu, sự kiện, Outing doanh nghiệp (B2B) và đối tác KOCHAM.
+            </div>
+          </div>
+
+          <div class="p-4 rounded-xl bg-[#eaf3ed] border border-[#a7d7b8] text-xs sm:text-sm text-[#1e3a2a] leading-relaxed">
+            <strong>Câu chuẩn pháp nhân hiển thị ở Footer &amp; trang Giới thiệu:</strong><br />
+            "Thương hiệu ElinkGolf được vận hành bởi Công ty TNHH Thể thao và Du lịch Toàn Cầu (MST: 0111193445), đơn vị kế thừa và phát triển hệ sinh thái E-Linkgolf từ năm 2019 (Công ty TNHH Tư vấn XD &amp; Dịch vụ Elinkgolf, MST: 0109025330)."
+          </div>
+        </div>
+
+        <!-- Right: 6 Unified Contact & Channel Standards -->
+        <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="bg-white border border-[#d9e2dc] rounded-xl p-4">
+            <div class="text-xs font-semibold text-[#0f5132]">1. WEBSITE CHÍNH</div>
+            <div class="font-bold text-sm text-[#0f172a] mt-1">https://elinkgolf.vn/</div>
+            <p class="mt-1.5 text-xs text-[#475569]">Chuyển hướng 301 tên miền golftravel.vn về elinkgolf.vn. Sửa ngay lỗi gõ nhầm elinkgolfl.vn trên banner.</p>
+          </div>
+          <div class="bg-white border border-[#d9e2dc] rounded-xl p-4">
+            <div class="text-xs font-semibold text-[#0f5132]">2. FANPAGE CHÍNH</div>
+            <div class="font-bold text-sm text-[#0f172a] mt-1">facebook.com/Elinkgolftravel</div>
+            <p class="mt-1.5 text-xs text-[#475569]">Tên chuẩn ElinkGolf VN. Sửa chữ in trên ảnh bìa khớp đúng URL, đổi email sang booking@elinkgolf.vn.</p>
+          </div>
+          <div class="bg-white border border-[#d9e2dc] rounded-xl p-4">
+            <div class="text-xs font-semibold text-[#0f5132]">3. 2 TRANG FACEBOOK PHỤ</div>
+            <div class="font-bold text-sm text-[#0f172a] mt-1">Gộp hoặc Tách rõ vai trò</div>
+            <p class="mt-1.5 text-xs text-[#475569]">Trang 61561891258249 đổi thành Group cộng đồng hoặc Page Events có username sạch, bỏ Gmail cá nhân &amp; cover 2/9 cũ. Gộp trang .0589011988 về trang chính.</p>
+          </div>
+          <div class="bg-white border border-[#d9e2dc] rounded-xl p-4">
+            <div class="text-xs font-semibold text-[#0f5132]">4. KÊNH TIKTOK</div>
+            <div class="font-bold text-sm text-[#0f172a] mt-1">tiktok.com/@elinkgolf</div>
+            <p class="mt-1.5 text-xs text-[#475569]">Gỡ ghim bảng giá tháng 5 cũ. Đồng bộ bio chỉ trỏ về elinkgolf.vn và 1 cặp hotline chính thức.</p>
+          </div>
+          <div class="bg-white border border-[#d9e2dc] rounded-xl p-4">
+            <div class="text-xs font-semibold text-[#0f5132]">5. ZALO OA &amp; KAKAOTALK</div>
+            <div class="font-bold text-sm text-[#0f172a] mt-1">zalo.me/elinkgolf &amp; KakaoTalk Channel</div>
+            <p class="mt-1.5 text-xs text-[#475569]">Dồn toàn bộ khách về 1 Zalo OA doanh nghiệp và 1 kênh KakaoTalk chính thức, bỏ dần link QR/Zalo cá nhân.</p>
+          </div>
+          <div class="bg-white border border-[#d9e2dc] rounded-xl p-4">
+            <div class="text-xs font-semibold text-[#0f5132]">6. HOTLINE, EMAIL &amp; VĂN PHÒNG</div>
+            <div class="font-bold text-sm text-[#0f172a] mt-1">058 777 1988 | 058 901 1988</div>
+            <p class="mt-1.5 text-xs text-[#475569]">Email: booking@elinkgolf.vn | VP: 565 Nguyễn Trãi, Thanh Xuân, Hà Nội. Gỡ sạch 5+ SĐT cá nhân và địa chỉ Nguyễn Tuân cũ.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. TEAM ROLES & INTERACTIVE RACI MATRIX -->
+    <section id="team" class="py-12 border-b border-[#d9e2dc] reveal-section">
+      <div class="mb-6 space-y-2 max-w-[65ch]">
+        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-[#0f172a]">Đội ngũ 6 Vai trò &amp; Bảng Phân công Nhiệm vụ (RACI)</h2>
+        <p class="text-sm sm:text-base text-[#475569]">
+          Nếu team tinh gọn 4-6 người có thể kiêm nhiệm vị trí. Bấm vào từng vai trò để làm nổi bật phần việc của người đó trong bảng phân công.
+        </p>
+      </div>
+
+      <!-- Plain-Vietnamese RACI Legend + Role Selector -->
+      <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+        <div class="flex flex-wrap gap-2 text-xs">
+          <span class="px-2.5 py-1 rounded-md bg-[#0f5132] text-white font-semibold">R = Làm chính</span>
+          <span class="px-2.5 py-1 rounded-md bg-[#dbeafe] text-[#1e40af] font-semibold">A = Duyệt cuối</span>
+          <span class="px-2.5 py-1 rounded-md bg-[#fef3c7] text-[#92400e] font-semibold">C = Phối hợp / Cấp dữ liệu</span>
+          <span class="px-2.5 py-1 rounded-md bg-[#f1f5f9] text-[#475569] font-semibold">I = Được báo cáo</span>
+        </div>
+        <div class="flex flex-wrap gap-1.5 no-print" role="group" aria-label="Chọn vai trò để lọc bảng RACI">
+          <button type="button" data-role="all" class="raci-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-[#0f5132] text-white cursor-pointer">Tất cả</button>
+          <button type="button" data-role="bod" class="raci-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-white border border-[#d9e2dc] text-[#334155] cursor-pointer">BOD / Giám đốc</button>
+          <button type="button" data-role="mkt" class="raci-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-white border border-[#d9e2dc] text-[#334155] cursor-pointer">Marketing Lead</button>
+          <button type="button" data-role="content" class="raci-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-white border border-[#d9e2dc] text-[#334155] cursor-pointer">Content &amp; Social</button>
+          <button type="button" data-role="design" class="raci-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-white border border-[#d9e2dc] text-[#334155] cursor-pointer">Designer</button>
+          <button type="button" data-role="web" class="raci-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-white border border-[#d9e2dc] text-[#334155] cursor-pointer">Web / Tech / SEO</button>
+          <button type="button" data-role="sales" class="raci-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-white border border-[#d9e2dc] text-[#334155] cursor-pointer">Sales &amp; CSKH</button>
+        </div>
+      </div>
+
+      <!-- Role Summary Callout -->
+      <div id="role-summary-box" class="mb-5 bg-white border border-[#d9e2dc] rounded-xl p-4 text-xs sm:text-sm text-[#334155]">
+        <strong class="text-[#0f5132]" id="role-summary-title">Toàn cảnh 6 vai trò (Co gọn được cho team 4-6 người):</strong>
+        <span id="role-summary-desc"> BOD duyệt định vị và ngân sách; Marketing Lead điều phối Brand Book, KPI và Ads; Content &amp; Social làm bài SEO, Facebook và 3 video TikTok/tuần; Designer làm Brand Kit &amp; Media Kit (có thể thuê ngoài theo tháng); Web/Tech sửa lỗi và nâng cấp Web (có thể thuê retainer Tháng 1-3); Sales cấp giá chuẩn và phản hồi Zalo/KakaoTalk trong 5 phút.</span>
+      </div>
+
+      <!-- RACI Table -->
+      <div class="bg-white border border-[#d9e2dc] rounded-xl overflow-x-auto">
+        <table class="w-full text-xs sm:text-sm text-left border-collapse min-w-[780px]">
+          <thead>
+            <tr class="bg-[#0f5132] text-white">
+              <th class="p-3 font-semibold">Nhóm công việc chính</th>
+              <th class="p-3 font-semibold text-center raci-col" data-col="bod">BOD</th>
+              <th class="p-3 font-semibold text-center raci-col" data-col="mkt">MKT Lead</th>
+              <th class="p-3 font-semibold text-center raci-col" data-col="content">Content</th>
+              <th class="p-3 font-semibold text-center raci-col" data-col="design">Designer</th>
+              <th class="p-3 font-semibold text-center raci-col" data-col="web">Web/SEO</th>
+              <th class="p-3 font-semibold text-center raci-col" data-col="sales">Sales/CSKH</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-[#e2e8f0]">
+            <tr>
+              <td class="p-3 font-medium text-[#0f172a]">1. Brand Book, Pháp lý (MST/BCT) &amp; Đầu mối</td>
+              <td class="p-3 text-center font-bold text-[#1e40af] raci-col" data-col="bod">A</td>
+              <td class="p-3 text-center font-bold text-[#0f5132] raci-col" data-col="mkt">R</td>
+              <td class="p-3 text-center text-[#64748b] raci-col" data-col="content">I</td>
+              <td class="p-3 text-center text-[#92400e] font-semibold raci-col" data-col="design">C</td>
+              <td class="p-3 text-center text-[#92400e] font-semibold raci-col" data-col="web">C</td>
+              <td class="p-3 text-center text-[#92400e] font-semibold raci-col" data-col="sales">C</td>
+            </tr>
+            <tr class="bg-[#f8fafc]">
+              <td class="p-3 font-medium text-[#0f172a]">2. Tái cấu trúc 3 FB, TikTok Bio &amp; Zalo OA</td>
+              <td class="p-3 text-center font-bold text-[#1e40af] raci-col" data-col="bod">A</td>
+              <td class="p-3 text-center font-bold text-[#0f5132] raci-col" data-col="mkt">A / R</td>
+              <td class="p-3 text-center font-bold text-[#0f5132] raci-col" data-col="content">R</td>
+              <td class="p-3 text-center text-[#92400e] font-semibold raci-col" data-col="design">C</td>
+              <td class="p-3 text-center text-[#64748b] raci-col" data-col="web">I</td>
+              <td class="p-3 text-center text-[#92400e] font-semibold raci-col" data-col="sales">C</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-medium text-[#0f172a]">3. Sửa lỗi Web, Mobile, Bộ lọc &amp; Đa ngôn ngữ</td>
+              <td class="p-3 text-center text-[#64748b] raci-col" data-col="bod">I</td>
+              <td class="p-3 text-center font-bold text-[#1e40af] raci-col" data-col="mkt">A</td>
+              <td class="p-3 text-center text-[#92400e] font-semibold raci-col" data-col="content">C</td>
+              <td class="p-3 text-center text-[#92400e] font-semibold raci-col" data-col="design">C</td>
+              <td class="p-3 text-center font-bold text-[#0f5132] raci-col" data-col="web">R</td>
+              <td class="p-3 text-center text-[#92400e] font-semibold raci-col" data-col="sales">C</td>
+            </tr>
+            <tr class="bg-[#f8fafc]">
+              <td class="p-3 font-medium text-[#0f172a]">4. Bộ Template Nhận diện &amp; Media Kit B2B</td>
+              <td class="p-3 text-center font-bold text-[#1e40af] raci-col" data-col="bod">A</td>
+              <td class="p-3 text-center text-[#92400e] font-semibold raci-col" data-col="mkt">C</td>
+              <td class="p-3 text-center text-[#92400e] font-semibold raci-col" data-col="content">C</td>
+              <td class="p-3 text-center font-bold text-[#0f5132] raci-col" data-col="design">R</td>
+              <td class="p-3 text-center text-[#64748b] raci-col" data-col="web">I</td>
+              <td class="p-3 text-center text-[#92400e] font-semibold raci-col" data-col="sales">C</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-medium text-[#0f172a]">5. Bảng giá HTML, SEO Tour &amp; Khách sạn</td>
+              <td class="p-3 text-center text-[#64748b] raci-col" data-col="bod">I</td>
+              <td class="p-3 text-center font-bold text-[#1e40af] raci-col" data-col="mkt">A</td>
+              <td class="p-3 text-center font-bold text-[#0f5132] raci-col" data-col="content">R</td>
+              <td class="p-3 text-center text-[#64748b] raci-col" data-col="design">I</td>
+              <td class="p-3 text-center font-bold text-[#0f5132] raci-col" data-col="web">R</td>
+              <td class="p-3 text-center text-[#92400e] font-semibold raci-col" data-col="sales">C (cấp giá)</td>
+            </tr>
+            <tr class="bg-[#f8fafc]">
+              <td class="p-3 font-medium text-[#0f172a]">6. Video TikTok (3 clip/tuần) &amp; Content FB</td>
+              <td class="p-3 text-center text-[#64748b] raci-col" data-col="bod">I</td>
+              <td class="p-3 text-center font-bold text-[#1e40af] raci-col" data-col="mkt">A</td>
+              <td class="p-3 text-center font-bold text-[#0f5132] raci-col" data-col="content">R</td>
+              <td class="p-3 text-center text-[#92400e] font-semibold raci-col" data-col="design">C</td>
+              <td class="p-3 text-center text-[#64748b] raci-col" data-col="web">I</td>
+              <td class="p-3 text-center text-[#92400e] font-semibold raci-col" data-col="sales">C (sân/giải)</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-medium text-[#0f172a]">7. Ngách Hàn Quốc (KOCHAM &amp; KakaoTalk)</td>
+              <td class="p-3 text-center font-bold text-[#1e40af] raci-col" data-col="bod">A</td>
+              <td class="p-3 text-center font-bold text-[#0f5132] raci-col" data-col="mkt">R</td>
+              <td class="p-3 text-center text-[#92400e] font-semibold raci-col" data-col="content">C</td>
+              <td class="p-3 text-center text-[#92400e] font-semibold raci-col" data-col="design">C</td>
+              <td class="p-3 text-center text-[#92400e] font-semibold raci-col" data-col="web">C (bản /ko/)</td>
+              <td class="p-3 text-center font-bold text-[#0f5132] raci-col" data-col="sales">R (tư vấn)</td>
+            </tr>
+            <tr class="bg-[#f8fafc]">
+              <td class="p-3 font-medium text-[#0f172a]">8. Giải đấu Thương hiệu, KOC &amp; Paid Ads</td>
+              <td class="p-3 text-center font-bold text-[#1e40af] raci-col" data-col="bod">A</td>
+              <td class="p-3 text-center font-bold text-[#0f5132] raci-col" data-col="mkt">R</td>
+              <td class="p-3 text-center font-bold text-[#0f5132] raci-col" data-col="content">R</td>
+              <td class="p-3 text-center text-[#92400e] font-semibold raci-col" data-col="design">C</td>
+              <td class="p-3 text-center text-[#92400e] font-semibold raci-col" data-col="web">C</td>
+              <td class="p-3 text-center text-[#92400e] font-semibold raci-col" data-col="sales">C</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 5. DETAILED 17-STEP ROADMAP (20 CARDS, DUAL PHASE + OWNER FILTER) -->
+    <section id="roadmap" class="py-12 border-b border-[#d9e2dc] reveal-section">
+      <div class="mb-6 space-y-2 max-w-[65ch]">
+        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-[#0f172a]">Kế hoạch Chi tiết 17 Bước (Tháng 1 đến Tháng 9)</h2>
+        <p class="text-sm sm:text-base text-[#475569]">
+          Lọc theo Giai đoạn hoặc theo Người làm chính (R) để mỗi thành viên xem ngay danh sách việc của riêng mình.
+        </p>
+      </div>
+
+      <!-- Dual Filters -->
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3 mb-6 no-print">
+        <div class="flex flex-wrap gap-2" role="tablist" aria-label="Lọc theo giai đoạn">
+          <button type="button" data-stage="all" class="stage-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium bg-[#0f5132] text-white cursor-pointer">Tất cả (20 mục)</button>
+          <button type="button" data-stage="g1" class="stage-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium bg-white border border-[#d9e2dc] text-[#334155] hover:border-[#0f5132] cursor-pointer">GĐ 1: Tháng 1 (Dọn dẹp)</button>
+          <button type="button" data-stage="g2" class="stage-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium bg-white border border-[#d9e2dc] text-[#334155] hover:border-[#0f5132] cursor-pointer">GĐ 2: Tháng 2-3 (Brand &amp; Web)</button>
+          <button type="button" data-stage="g3" class="stage-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium bg-white border border-[#d9e2dc] text-[#334155] hover:border-[#0f5132] cursor-pointer">GĐ 3: Tháng 4-6 (Hàn &amp; B2B)</button>
+          <button type="button" data-stage="g4" class="stage-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium bg-white border border-[#d9e2dc] text-[#334155] hover:border-[#0f5132] cursor-pointer">GĐ 4: Tháng 7-9 (Mở rộng)</button>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <label for="owner-filter" class="text-xs font-medium text-[#475569] whitespace-nowrap">Người làm chính:</label>
+          <select id="owner-filter" class="px-3 py-2 rounded-lg bg-white border border-[#d9e2dc] text-xs sm:text-sm text-[#0f172a] focus:outline-none focus:border-[#0f5132]">
+            <option value="all">Tất cả vị trí</option>
+            <option value="bod">BOD / Giám đốc</option>
+            <option value="mkt">Marketing Lead</option>
+            <option value="content">Content &amp; Social</option>
+            <option value="design">Designer</option>
+            <option value="web">Web / Tech / SEO</option>
+            <option value="sales">Sales &amp; CSKH</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="roadmap-empty" class="hidden bg-white border border-[#d9e2dc] rounded-xl p-6 text-center text-sm text-[#475569]">
+        Không có bước nào khớp bộ lọc đang chọn. Bấm "Tất cả" để xem toàn bộ 17 bước.
+      </div>
+
+      <!-- 20 Cards covering Step 1.1 -> Step 17 -->
+      <div id="roadmap-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <!-- GĐ 1: Tháng 1 (Tuần 1-4) -->
+        <article data-stage="g1" data-owners="mkt" class="roadmap-card flex flex-col justify-between bg-white border border-[#d9e2dc] border-l-4 border-l-[#991b1b] rounded-xl p-4 sm:p-5">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="px-2 py-0.5 rounded-md bg-[#fee2e2] text-[#991b1b] font-bold text-[11px]">GĐ 1 | TUẦN 1</span>
+              <span class="text-xs font-medium text-[#475569]">Chính: MKT Lead | Duyệt: BOD</span>
+            </div>
+            <h3 class="text-sm sm:text-base font-bold text-[#0f172a]">Bước 1.1: Chốt 1 đầu mối &amp; Brand Book 1 trang</h3>
+            <p class="mt-1.5 text-xs sm:text-sm text-[#475569] leading-relaxed">Khóa 1 tên thương hiệu ElinkGolf, viết rõ quan hệ 2 công ty, chốt 1 cặp hotline, 1 email booking@elinkgolf.vn, 1 Zalo OA, 1 địa chỉ 565 Nguyễn Trãi.</p>
+          </div>
+          <div class="mt-3 pt-2.5 border-t border-[#f1f5f9] text-xs text-[#0f5132] font-semibold">Đầu ra: Tài liệu Brand Quick-Guide v1.0 dùng ngay toàn công ty</div>
+        </article>
+
+        <article data-stage="g1" data-owners="bod web" class="roadmap-card flex flex-col justify-between bg-white border border-[#d9e2dc] border-l-4 border-l-[#991b1b] rounded-xl p-4 sm:p-5">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="px-2 py-0.5 rounded-md bg-[#fee2e2] text-[#991b1b] font-bold text-[11px]">GĐ 1 | TUẦN 1</span>
+              <span class="text-xs font-medium text-[#475569]">Chính: BOD + Web | Duyệt: BOD</span>
+            </div>
+            <h3 class="text-sm sm:text-base font-bold text-[#0f172a]">Bước 1.2: Công khai MST, Lữ hành &amp; nộp Bộ Công Thương</h3>
+            <p class="mt-1.5 text-xs sm:text-sm text-[#475569] leading-relaxed">Đưa MST (0111193445 / 0109025330) và số giấy phép lữ hành lên Footer; nộp hồ sơ thông báo Website TMĐT với Bộ Công Thương (online.gov.vn).</p>
+          </div>
+          <div class="mt-3 pt-2.5 border-t border-[#f1f5f9] text-xs text-[#0f5132] font-semibold">Đầu ra: Footer đủ thông tin pháp lý + Biên nhận nộp hồ sơ BCT</div>
+        </article>
+
+        <article data-stage="g1" data-owners="web design" class="roadmap-card flex flex-col justify-between bg-white border border-[#d9e2dc] border-l-4 border-l-[#991b1b] rounded-xl p-4 sm:p-5">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="px-2 py-0.5 rounded-md bg-[#fee2e2] text-[#991b1b] font-bold text-[11px]">GĐ 1 | TUẦN 2</span>
+              <span class="text-xs font-medium text-[#475569]">Chính: Web + Design | Duyệt: MKT Lead</span>
+            </div>
+            <h3 class="text-sm sm:text-base font-bold text-[#0f172a]">Bước 2.1: Sửa toàn bộ lỗi chính tả, sai giá &amp; link 404</h3>
+            <p class="mt-1.5 text-xs sm:text-sm text-[#475569] leading-relaxed">Sửa banner elinkgolfl.vn, Gofl, silder; sửa lệch giá Tuần Châu (2.4M/1.94M) và Combo Hà Nội (9.519M/5.919M); chuyển Tân Sơn Nhất về Miền Nam; xóa sân trùng; sửa ảnh footer 404; ẩn /bao-tri.</p>
+          </div>
+          <div class="mt-3 pt-2.5 border-t border-[#f1f5f9] text-xs text-[#0f5132] font-semibold">Đầu ra: 0 link 404 ở menu chính, 0 sai giá, 0 lỗi chính tả trang chủ</div>
+        </article>
+
+        <article data-stage="g1" data-owners="web" class="roadmap-card flex flex-col justify-between bg-white border border-[#d9e2dc] border-l-4 border-l-[#991b1b] rounded-xl p-4 sm:p-5">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="px-2 py-0.5 rounded-md bg-[#fee2e2] text-[#991b1b] font-bold text-[11px]">GĐ 1 | TUẦN 2</span>
+              <span class="text-xs font-medium text-[#475569]">Chính: Web | Duyệt: MKT Lead</span>
+            </div>
+            <h3 class="text-sm sm:text-base font-bold text-[#0f172a]">Bước 2.2: Xử lý trang trống &amp; giao diện Mobile/Footer</h3>
+            <p class="mt-1.5 text-xs sm:text-sm text-[#475569] leading-relaxed">Đổ nội dung cho /ve-chung-toi và /dat-tee-time, tạm ẩn mục Khách sạn/Outbound nếu chưa có hàng, gỡ khối đen che footer, gắn icon TikTok, sửa nút nổi mobile không đè chữ.</p>
+          </div>
+          <div class="mt-3 pt-2.5 border-t border-[#f1f5f9] text-xs text-[#0f5132] font-semibold">Đầu ra: Không còn trang trống; hiển thị sạch trên màn hình điện thoại 390px</div>
+        </article>
+
+        <article data-stage="g1" data-owners="content design" class="roadmap-card flex flex-col justify-between bg-white border border-[#d9e2dc] border-l-4 border-l-[#991b1b] rounded-xl p-4 sm:p-5">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="px-2 py-0.5 rounded-md bg-[#fee2e2] text-[#991b1b] font-bold text-[11px]">GĐ 1 | TUẦN 3</span>
+              <span class="text-xs font-medium text-[#475569]">Chính: Content + Design | Duyệt: MKT Lead</span>
+            </div>
+            <h3 class="text-sm sm:text-base font-bold text-[#0f172a]">Bước 3.1: Quy hoạch lại 3 trang Facebook</h3>
+            <p class="mt-1.5 text-xs sm:text-sm text-[#475569] leading-relaxed">Chuẩn hóa /Elinkgolftravel làm trang chính (sửa cover khớp URL, đổi email). Gộp trang .0589011988 về trang chính; biến trang 61561891258249 thành kênh B2B/Group sạch, bỏ Gmail cá nhân &amp; cover 2/9 cũ.</p>
+          </div>
+          <div class="mt-3 pt-2.5 border-t border-[#f1f5f9] text-xs text-[#0f5132] font-semibold">Đầu ra: 1 Fanpage chính chuẩn mực + 1 kênh Cộng đồng/B2B rõ vai trò</div>
+        </article>
+
+        <article data-stage="g1" data-owners="content sales" class="roadmap-card flex flex-col justify-between bg-white border border-[#d9e2dc] border-l-4 border-l-[#991b1b] rounded-xl p-4 sm:p-5">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="px-2 py-0.5 rounded-md bg-[#fee2e2] text-[#991b1b] font-bold text-[11px]">GĐ 1 | TUẦN 3</span>
+              <span class="text-xs font-medium text-[#475569]">Chính: Content + Sales | Duyệt: MKT Lead</span>
+            </div>
+            <h3 class="text-sm sm:text-base font-bold text-[#0f172a]">Bước 3.2: Dọn đầu kênh TikTok &amp; cài auto-reply Zalo OA</h3>
+            <p class="mt-1.5 text-xs sm:text-sm text-[#475569] leading-relaxed">Gỡ ghim bảng giá tháng 5 cũ trên @elinkgolf, ghim video giới thiệu hoặc bảng giá mới, thống nhất bio. Cài lời chào tự động khi khách nhắn vào Zalo OA zalo.me/elinkgolf.</p>
+          </div>
+          <div class="mt-3 pt-2.5 border-t border-[#f1f5f9] text-xs text-[#0f5132] font-semibold">Đầu ra: TikTok Bio + bài ghim mới + kịch bản chào Zalo OA</div>
+        </article>
+
+        <article data-stage="g1" data-owners="web" class="roadmap-card flex flex-col justify-between bg-white border border-[#d9e2dc] border-l-4 border-l-[#991b1b] rounded-xl p-4 sm:p-5">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="px-2 py-0.5 rounded-md bg-[#fee2e2] text-[#991b1b] font-bold text-[11px]">GĐ 1 | TUẦN 4</span>
+              <span class="text-xs font-medium text-[#475569]">Chính: Web | Duyệt: MKT Lead</span>
+            </div>
+            <h3 class="text-sm sm:text-base font-bold text-[#0f172a]">Bước 4.1: Gắn công cụ đo lường GA4, Pixel &amp; Redirect 301</h3>
+            <p class="mt-1.5 text-xs sm:text-sm text-[#475569] leading-relaxed">Cài Google Analytics 4, Search Console, Meta Pixel, TikTok Pixel và gắn mã UTM cho mọi link trên Social. Chuyển hướng 301 tên miền golftravel.vn về elinkgolf.vn.</p>
+          </div>
+          <div class="mt-3 pt-2.5 border-t border-[#f1f5f9] text-xs text-[#0f5132] font-semibold">Đầu ra: Đo được chính xác lượt khách bấm Form, Zalo và Hotline từ từng kênh</div>
+        </article>
+
+        <!-- GĐ 2: Tháng 2-3 (Tuần 5-12) -->
+        <article data-stage="g2" data-owners="design" class="roadmap-card flex flex-col justify-between bg-white border border-[#d9e2dc] border-l-4 border-l-[#92400e] rounded-xl p-4 sm:p-5">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="px-2 py-0.5 rounded-md bg-[#fef3c7] text-[#92400e] font-bold text-[11px]">GĐ 2 | THÁNG 2</span>
+              <span class="text-xs font-medium text-[#475569]">Chính: Designer | Duyệt: MKT Lead</span>
+            </div>
+            <h3 class="text-sm sm:text-base font-bold text-[#0f172a]">Bước 5: Làm 6 bộ mẫu thiết kế chuẩn (Brand Identity Kit)</h3>
+            <p class="mt-1.5 text-xs sm:text-sm text-[#475569] leading-relaxed">Khóa bảng màu, font chữ và làm sẵn 6 mẫu Canva/Figma: Bảng giá tuần/đêm, Flash Deal, Combo Stay &amp; Play, Cover video TikTok, Slide hồ sơ B2B, Chữ ký email.</p>
+          </div>
+          <div class="mt-3 pt-2.5 border-t border-[#f1f5f9] text-xs text-[#0f5132] font-semibold">Đầu ra: Từ Tuần 7 mọi ấn phẩm đều dùng chung 1 khuôn mẫu thống nhất</div>
+        </article>
+
+        <article data-stage="g2" data-owners="web" class="roadmap-card flex flex-col justify-between bg-white border border-[#d9e2dc] border-l-4 border-l-[#92400e] rounded-xl p-4 sm:p-5">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="px-2 py-0.5 rounded-md bg-[#fef3c7] text-[#92400e] font-bold text-[11px]">GĐ 2 | THÁNG 2</span>
+              <span class="text-xs font-medium text-[#475569]">Chính: Web | Duyệt: MKT Lead</span>
+            </div>
+            <h3 class="text-sm sm:text-base font-bold text-[#0f172a]">Bước 6: Nâng cấp bộ lọc 64+ sân &amp; Form đặt chỗ 5 phút</h3>
+            <p class="mt-1.5 text-xs sm:text-sm text-[#475569] leading-relaxed">Bỏ giỏ hàng WooCommerce bị lỗi; giữ 1 nút CTA "Đặt Tee-time / Báo giá 5 phút" mở form chọn sẵn Sân, Ngày, Giờ, Số người. Thêm bộ lọc Miền/Tỉnh/Giá/Đèn đêm ở /san-golf.</p>
+          </div>
+          <div class="mt-3 pt-2.5 border-t border-[#f1f5f9] text-xs text-[#0f5132] font-semibold">Đầu ra: Tìm sân dưới 30 giây, form gửi thẳng thông báo cho Sales</div>
+        </article>
+
+        <article data-stage="g2" data-owners="web content" class="roadmap-card flex flex-col justify-between bg-white border border-[#d9e2dc] border-l-4 border-l-[#92400e] rounded-xl p-4 sm:p-5">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="px-2 py-0.5 rounded-md bg-[#fef3c7] text-[#92400e] font-bold text-[11px]">GĐ 2 | THÁNG 2-3</span>
+              <span class="text-xs font-medium text-[#475569]">Chính: Web + Content | Duyệt: MKT Lead</span>
+            </div>
+            <h3 class="text-sm sm:text-base font-bold text-[#0f172a]">Bước 7: Bảng giá HTML chuẩn SEO &amp; Đa ngôn ngữ Anh/Hàn thật</h3>
+            <p class="mt-1.5 text-xs sm:text-sm text-[#475569] leading-relaxed">Đổi bảng giá ảnh sang bảng chữ HTML tìm kiếm được trên 1 link cố định (/bang-gia-san-golf-toan-quoc/). Thay plugin GTranslate hỏng bằng WPML/Polylang cho bản /en/ và /ko/.</p>
+          </div>
+          <div class="mt-3 pt-2.5 border-t border-[#f1f5f9] text-xs text-[#0f5132] font-semibold">Đầu ra: Google đọc được bảng giá; bản tiếng Anh &amp; tiếng Hàn chạy mượt</div>
+        </article>
+
+        <article data-stage="g2" data-owners="content" class="roadmap-card flex flex-col justify-between bg-white border border-[#d9e2dc] border-l-4 border-l-[#92400e] rounded-xl p-4 sm:p-5">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="px-2 py-0.5 rounded-md bg-[#fef3c7] text-[#92400e] font-bold text-[11px]">GĐ 2 | THÁNG 3</span>
+              <span class="text-xs font-medium text-[#475569]">Chính: Content | Duyệt: MKT Lead</span>
+            </div>
+            <h3 class="text-sm sm:text-base font-bold text-[#0f172a]">Bước 8: Chạy đều 3 video TikTok/tuần, 4-5 bài FB &amp; 3 bài SEO</h3>
+            <p class="mt-1.5 text-xs sm:text-sm text-[#475569] leading-relaxed">TikTok quay video thật (Review sân 60s, Săn giờ vàng/đèn đêm, Hậu trường giải, Mẹo golf). FB chia 40% Deal, 30% Giải đấu &amp; 52 đánh giá 5 sao, 20% Review sân, 10% Đối tác.</p>
+          </div>
+          <div class="mt-3 pt-2.5 border-t border-[#f1f5f9] text-xs text-[#0f5132] font-semibold">Đầu ra: 12 clip TikTok/tháng đạt trung bình &gt;= 1.500 views/clip (mục tiêu)</div>
+        </article>
+
+        <!-- GĐ 3: Tháng 4-6 (Quý II) -->
+        <article data-stage="g3" data-owners="mkt design" class="roadmap-card flex flex-col justify-between bg-white border border-[#d9e2dc] border-l-4 border-l-[#0f5132] rounded-xl p-4 sm:p-5">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="px-2 py-0.5 rounded-md bg-[#eaf3ed] text-[#0f5132] font-bold text-[11px]">GĐ 3 | THÁNG 4</span>
+              <span class="text-xs font-medium text-[#475569]">Chính: MKT Lead + Design | Duyệt: BOD</span>
+            </div>
+            <h3 class="text-sm sm:text-base font-bold text-[#0f172a]">Bước 9: Đóng gói trang Dịch vụ &amp; Hồ sơ năng lực Giải đấu B2B</h3>
+            <p class="mt-1.5 text-xs sm:text-sm text-[#475569] leading-relaxed">Làm trang /to-chuc-giai-golf/ kèm 3-5 giải đấu đã làm thực tế; thiết kế file Media Kit PDF (Việt - Anh/Hàn) chia 3 gói (40-60, 80-120 và 144 golfer).</p>
+          </div>
+          <div class="mt-3 pt-2.5 border-t border-[#f1f5f9] text-xs text-[#0f5132] font-semibold">Đầu ra: Trang giải đấu + File hồ sơ PDF kèm quy trình báo giá trong 24h</div>
+        </article>
+
+        <article data-stage="g3" data-owners="sales mkt" class="roadmap-card flex flex-col justify-between bg-white border border-[#d9e2dc] border-l-4 border-l-[#0f5132] rounded-xl p-4 sm:p-5">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="px-2 py-0.5 rounded-md bg-[#eaf3ed] text-[#0f5132] font-bold text-[11px]">GĐ 3 | THÁNG 4-5</span>
+              <span class="text-xs font-medium text-[#475569]">Chính: Sales (Hàn) + MKT | Duyệt: BOD</span>
+            </div>
+            <h3 class="text-sm sm:text-base font-bold text-[#0f172a]">Bước 10: Kích hoạt ngách Golfer Hàn Quốc qua KOCHAM &amp; KakaoTalk</h3>
+            <p class="mt-1.5 text-xs sm:text-sm text-[#475569] leading-relaxed">Lập KakaoTalk Channel chính thức; gửi Bảng giá &amp; Combo song ngữ Việt-Hàn 2 tuần/lần tới cộng đồng doanh nghiệp Hàn tại Hà Nội, Bắc Ninh, Hải Phòng, Bình Dương.</p>
+          </div>
+          <div class="mt-3 pt-2.5 border-t border-[#f1f5f9] text-xs text-[#0f5132] font-semibold">Đầu ra: Mục tiêu 15-25 lượt hỏi đặt sân/tour từ khách Hàn mỗi tháng</div>
+        </article>
+
+        <article data-stage="g3" data-owners="sales content" class="roadmap-card flex flex-col justify-between bg-white border border-[#d9e2dc] border-l-4 border-l-[#0f5132] rounded-xl p-4 sm:p-5">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="px-2 py-0.5 rounded-md bg-[#eaf3ed] text-[#0f5132] font-bold text-[11px]">GĐ 3 | THÁNG 5</span>
+              <span class="text-xs font-medium text-[#475569]">Chính: Sales + Content | Duyệt: MKT Lead</span>
+            </div>
+            <h3 class="text-sm sm:text-base font-bold text-[#0f172a]">Bước 11: Mở bán 5-8 Tour Outbound &amp; 20-30 Khách sạn thật</h3>
+            <p class="mt-1.5 text-xs sm:text-sm text-[#475569] leading-relaxed">Tận dụng sẵn 14 sân Bangkok để đóng gói Tour Thái Lan 4N3Đ/5N4Đ, Hàn, Nhật có lịch trình từng ngày; đưa 20-30 khách sạn/resort cạnh sân lên web để xóa các trang trống.</p>
+          </div>
+          <div class="mt-3 pt-2.5 border-t border-[#f1f5f9] text-xs text-[#0f5132] font-semibold">Đầu ra: 100% mục trên menu Website đều có sản phẩm thật để đặt</div>
+        </article>
+
+        <article data-stage="g3" data-owners="mkt content" class="roadmap-card flex flex-col justify-between bg-white border border-[#d9e2dc] border-l-4 border-l-[#0f5132] rounded-xl p-4 sm:p-5">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="px-2 py-0.5 rounded-md bg-[#eaf3ed] text-[#0f5132] font-bold text-[11px]">GĐ 3 | THÁNG 5-6</span>
+              <span class="text-xs font-medium text-[#475569]">Chính: MKT + Content | Duyệt: BOD</span>
+            </div>
+            <h3 class="text-sm sm:text-base font-bold text-[#0f172a]">Bước 12: Loyalty Flight 4 trên Zalo OA, thuê KOC &amp; chạy Search Ads</h3>
+            <p class="mt-1.5 text-xs sm:text-sm text-[#475569] leading-relaxed">Gửi deal giờ vàng thứ 3 hàng tuần theo vùng trên Zalo OA + tặng phụ kiện logo ElinkGolf cho nhóm Flight 4 đặt lần 2. Thuê 3-5 KOC gắn mã riêng đo đơn; chạy thử Google Search từ khóa đặt sân.</p>
+          </div>
+          <div class="mt-3 pt-2.5 border-t border-[#f1f5f9] text-xs text-[#0f5132] font-semibold">Đầu ra: Tỷ lệ khách quay lại trong 60 ngày hướng tới &gt;= 25-30% (mục tiêu)</div>
+        </article>
+
+        <!-- GĐ 4: Tháng 7-9 (Quý III) -->
+        <article data-stage="g4" data-owners="bod mkt sales" class="roadmap-card flex flex-col justify-between bg-white border border-[#d9e2dc] border-l-4 border-l-[#1e40af] rounded-xl p-4 sm:p-5">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="px-2 py-0.5 rounded-md bg-[#dbeafe] text-[#1e40af] font-bold text-[11px]">GĐ 4 | THÁNG 7</span>
+              <span class="text-xs font-medium text-[#475569]">Chính: BOD + MKT + Sales | Duyệt: BOD</span>
+            </div>
+            <h3 class="text-sm sm:text-base font-bold text-[#0f172a]">Bước 13: Tổ chức Giải đấu Thương hiệu (ElinkGolf x KOCHAM Cup)</h3>
+            <p class="mt-1.5 text-xs sm:text-sm text-[#475569] leading-relaxed">Tổ chức giải 100-144 golfer kết hợp khách VIP và doanh nghiệp (kêu gọi đồng tài trợ); quay video recap, chụp ảnh chuyên nghiệp và phủ 3-5 bài PR báo chí golf/doanh nhân.</p>
+          </div>
+          <div class="mt-3 pt-2.5 border-t border-[#f1f5f9] text-xs text-[#0f5132] font-semibold">Đầu ra: Kho tư liệu PR cao cấp + danh sách 100+ khách hàng B2B mới</div>
+        </article>
+
+        <article data-stage="g4" data-owners="bod sales" class="roadmap-card flex flex-col justify-between bg-white border border-[#d9e2dc] border-l-4 border-l-[#1e40af] rounded-xl p-4 sm:p-5">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="px-2 py-0.5 rounded-md bg-[#dbeafe] text-[#1e40af] font-bold text-[11px]">GĐ 4 | THÁNG 7-8</span>
+              <span class="text-xs font-medium text-[#475569]">Chính: BOD + Sales | Duyệt: BOD</span>
+            </div>
+            <h3 class="text-sm sm:text-base font-bold text-[#0f172a]">Bước 14: Ra mắt Gói Đặt sân Năm cho Doanh nghiệp &amp; Membership</h3>
+            <p class="mt-1.5 text-xs sm:text-sm text-[#475569] leading-relaxed">Đóng gói hạn mức đặt sân + 1 giải Outing năm cho ngân hàng/FDI (chiết khấu bậc thang, xuất hóa đơn tổng hàng tháng). Mở mục chuyển nhượng thẻ hội viên minh bạch nếu đủ nguồn thẻ.</p>
+          </div>
+          <div class="mt-3 pt-2.5 border-t border-[#f1f5f9] text-xs text-[#0f5132] font-semibold">Đầu ra: Ký hợp đồng doanh nghiệp định kỳ, tạo dòng tiền lặp lại ổn định</div>
+        </article>
+
+        <article data-stage="g4" data-owners="web sales" class="roadmap-card flex flex-col justify-between bg-white border border-[#d9e2dc] border-l-4 border-l-[#1e40af] rounded-xl p-4 sm:p-5">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="px-2 py-0.5 rounded-md bg-[#dbeafe] text-[#1e40af] font-bold text-[11px]">GĐ 4 | THÁNG 8</span>
+              <span class="text-xs font-medium text-[#475569]">Chính: Web + Sales | Duyệt: MKT Lead</span>
+            </div>
+            <h3 class="text-sm sm:text-base font-bold text-[#0f172a]">Bước 15: Tự động hóa CRM phân hạng khách &amp; Tra cứu giờ nhanh</h3>
+            <p class="mt-1.5 text-xs sm:text-sm text-[#475569] leading-relaxed">Gom dữ liệu Form, Zalo OA, KakaoTalk về CRM (Silver / Gold / VIP Corporate) để tự động gửi nhắc lịch chơi, ưu đãi sinh nhật; nâng cấp bảng giờ trống cập nhật theo tuần trên web.</p>
+          </div>
+          <div class="mt-3 pt-2.5 border-t border-[#f1f5f9] text-xs text-[#0f5132] font-semibold">Đầu ra: 100% khách lưu lịch sử phân hạng; giảm 50% thời gian hỏi giá lặp lại</div>
+        </article>
+
+        <article data-stage="g4" data-owners="mkt content" class="roadmap-card flex flex-col justify-between bg-white border border-[#d9e2dc] border-l-4 border-l-[#1e40af] rounded-xl p-4 sm:p-5">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="px-2 py-0.5 rounded-md bg-[#dbeafe] text-[#1e40af] font-bold text-[11px]">GĐ 4 | THÁNG 8-9</span>
+              <span class="text-xs font-medium text-[#475569]">Chính: MKT + Content | Duyệt: BOD</span>
+            </div>
+            <h3 class="text-sm sm:text-base font-bold text-[#0f172a]">Bước 16: Mở rộng Ads 3 ngôn ngữ, Retargeting &amp; Giới thiệu bạn</h3>
+            <p class="mt-1.5 text-xs sm:text-sm text-[#475569] leading-relaxed">Mở rộng Google Search (Việt-Anh-Hàn), chạy bám đuổi Meta/TikTok tới người đã xem &gt;50% video sân, kích hoạt chương trình giới thiệu Flight 4 mới tặng quà cho cả 2 nhóm.</p>
+          </div>
+          <div class="mt-3 pt-2.5 border-t border-[#f1f5f9] text-xs text-[#0f5132] font-semibold">Đầu ra: Cân bằng đơn từ SEO/Giới thiệu/Zalo CRM và kênh trả phí</div>
+        </article>
+
+        <article data-stage="g4" data-owners="mkt" class="roadmap-card flex flex-col justify-between bg-white border border-[#d9e2dc] border-l-4 border-l-[#1e40af] rounded-xl p-4 sm:p-5">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="px-2 py-0.5 rounded-md bg-[#dbeafe] text-[#1e40af] font-bold text-[11px]">GĐ 4 | CUỐI THÁNG 9</span>
+              <span class="text-xs font-medium text-[#475569]">Chính: MKT Lead | Duyệt: BOD</span>
+            </div>
+            <h3 class="text-sm sm:text-base font-bold text-[#0f172a]">Bước 17: Kiểm toán thương hiệu lần 2 &amp; Chốt kế hoạch năm sau</h3>
+            <p class="mt-1.5 text-xs sm:text-sm text-[#475569] leading-relaxed">Chấm lại bộ 5 trụ cột như đợt 12/2026 để đo tăng trưởng thực tế; cập nhật toàn bộ bài học thành công/thất bại vào tài liệu Product Marketing v2.</p>
+          </div>
+          <div class="mt-3 pt-2.5 border-t border-[#f1f5f9] text-xs text-[#0f5132] font-semibold">Đầu ra: Điểm sức khỏe thương hiệu đạt mục tiêu &gt;= 7.8 - 8.0 / 10</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 6. SCORE TRAJECTORY CHART & 4-MILESTONE KPI TABLE -->
+    <section id="kpi" class="py-12 border-b border-[#d9e2dc] reveal-section">
+      <div class="mb-8 space-y-2 max-w-[65ch]">
+        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-[#0f172a]">Đường đi Điểm Thương hiệu &amp; KPI 4 Cột mốc</h2>
+        <p class="text-sm sm:text-base text-[#475569]">
+          Các số liệu Tháng 1, 3, 6, 9 là mục tiêu đề xuất để nghiệm thu tiến độ từng chặng so với nền hiện trạng 12/2026.
+        </p>
+      </div>
+
+      <!-- Interactive SVG Trajectory Chart + Milestone Inspector -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 mb-8">
+        <div class="lg:col-span-7 bg-white border border-[#d9e2dc] rounded-xl p-5">
+          <div class="flex items-center justify-between border-b border-[#f1f5f9] pb-3 mb-4">
+            <span class="text-sm font-bold text-[#0f172a]">Biểu đồ tăng trưởng Điểm Sức khỏe Tổng thể (Thang 10)</span>
+            <span class="text-xs text-[#475569]">Bấm vào từng điểm mốc</span>
+          </div>
+          <svg viewBox="0 0 600 230" class="w-full h-auto block" role="img" aria-label="Biểu đồ đường tăng trưởng điểm thương hiệu từ 4.1 lên 8.0">
+            <!-- Horizontal grid lines for 4, 6, 8, 10 -->
+            <line x1="60" y1="30" x2="560" y2="30" stroke="#e2e8f0" stroke-width="1" />
+            <text x="48" y="34" text-anchor="end" fill="#64748b" font-size="12">10</text>
+            <line x1="60" y1="75" x2="560" y2="75" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4 3" />
+            <text x="48" y="79" text-anchor="end" fill="#0f5132" font-size="12" font-weight="600">8.0</text>
+            <line x1="60" y1="120" x2="560" y2="120" stroke="#e2e8f0" stroke-width="1" />
+            <text x="48" y="124" text-anchor="end" fill="#64748b" font-size="12">6.0</text>
+            <line x1="60" y1="165" x2="560" y2="165" stroke="#e2e8f0" stroke-width="1" />
+            <text x="48" y="169" text-anchor="end" fill="#64748b" font-size="12">4.0</text>
+
+            <!-- Area & Polyline: 4.1 (x=100,y=162.75), 6.3 (x=240,y=113.25), 7.4 (x=380,y=88.5), 8.0 (x=520,y=75) -->
+            <polygon points="100,162.75 240,113.25 380,88.5 520,75 520,185 100,185" fill="#0f5132" fill-opacity="0.10" />
+            <polyline points="100,162.75 240,113.25 380,88.5 520,75" fill="none" stroke="#0f5132" stroke-width="3" stroke-linejoin="round" />
+
+            <!-- X Axis Labels -->
+            <text x="100" y="208" text-anchor="middle" fill="#475569" font-size="12" font-weight="600">12/2026 (Nay)</text>
+            <text x="240" y="208" text-anchor="middle" fill="#475569" font-size="12" font-weight="600">Tháng 3</text>
+            <text x="380" y="208" text-anchor="middle" fill="#475569" font-size="12" font-weight="600">Tháng 6</text>
+            <text x="520" y="208" text-anchor="middle" fill="#0f5132" font-size="12" font-weight="700">Tháng 9</text>
+
+            <!-- Interactive Nodes -->
+            <g class="kpi-node cursor-pointer" data-ms="m0">
+              <circle cx="100" cy="162.75" r="7" fill="#991b1b" stroke="#ffffff" stroke-width="2" />
+              <text x="100" y="148" text-anchor="middle" fill="#991b1b" font-size="12.5" font-weight="700">4.1</text>
+            </g>
+            <g class="kpi-node cursor-pointer" data-ms="m3">
+              <circle cx="240" cy="113.25" r="7" fill="#0f5132" stroke="#ffffff" stroke-width="2" />
+              <text x="240" y="98" text-anchor="middle" fill="#0f5132" font-size="12.5" font-weight="700">6.3</text>
+            </g>
+            <g class="kpi-node cursor-pointer" data-ms="m6">
+              <circle cx="380" cy="88.5" r="7" fill="#0f5132" stroke="#ffffff" stroke-width="2" />
+              <text x="380" y="73" text-anchor="middle" fill="#0f5132" font-size="12.5" font-weight="700">7.4</text>
+            </g>
+            <g class="kpi-node cursor-pointer" data-ms="m9">
+              <circle cx="520" cy="75" r="8" fill="#0f5132" stroke="#fde047" stroke-width="2.5" />
+              <text x="520" y="59" text-anchor="middle" fill="#0f5132" font-size="12.5" font-weight="700">8.0</text>
+            </g>
+          </svg>
+        </div>
+
+        <div class="lg:col-span-5 bg-[#eaf3ed] border border-[#a7d7b8] rounded-xl p-5 flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-semibold text-[#0f5132]" id="ms-tag">MỐC ĐANG XEM: MỤC TIÊU CUỐI THÁNG 9 (8.0 / 10)</div>
+            <h3 class="text-lg font-bold text-[#0f172a] mt-1" id="ms-title">Khẳng định thương hiệu &amp; doanh thu lặp lại</h3>
+            <div class="grid grid-cols-2 gap-2.5 mt-4 text-xs">
+              <div class="bg-white rounded-lg p-3 border border-[#cde0d1]">Website UX / CRO: <strong id="ms-web" class="text-[#0f5132]">8.0</strong></div>
+              <div class="bg-white rounded-lg p-3 border border-[#cde0d1]">Nhận diện Brand: <strong id="ms-brand" class="text-[#0f5132]">8.5</strong></div>
+              <div class="bg-white rounded-lg p-3 border border-[#cde0d1]">Kênh Social: <strong id="ms-social" class="text-[#0f5132]">7.8</strong></div>
+              <div class="bg-white rounded-lg p-3 border border-[#cde0d1]">Nội dung &amp; SEO: <strong id="ms-seo" class="text-[#0f5132]">8.0</strong></div>
+              <div class="col-span-2 bg-white rounded-lg p-3 border border-[#cde0d1]">Phễu chuyển đổi &amp; Pháp lý: <strong id="ms-trust" class="text-[#0f5132]">7.8</strong></div>
+            </div>
+          </div>
+          <p class="mt-4 text-xs text-[#334155] leading-relaxed" id="ms-note">
+            Đạt chuẩn khi hoàn tất giải đấu thương hiệu riêng, gói Corporate Retainer, CRM tự động hóa và kiểm toán lần 2.
+          </p>
+        </div>
+      </div>
+
+      <!-- Full 8-Row KPI Milestone Table -->
+      <div class="bg-white border border-[#d9e2dc] rounded-xl overflow-x-auto">
+        <table class="w-full text-xs sm:text-sm text-left border-collapse min-w-[780px]">
+          <thead>
+            <tr class="bg-[#0f5132] text-white">
+              <th class="p-3 font-semibold">Chỉ số nghiệm thu (KPI)</th>
+              <th class="p-3 font-semibold text-center">Hiện trạng (12/2026)</th>
+              <th class="p-3 font-semibold text-center">Mục tiêu Tháng 1</th>
+              <th class="p-3 font-semibold text-center">Mục tiêu Tháng 3</th>
+              <th class="p-3 font-semibold text-center">Mục tiêu Tháng 6</th>
+              <th class="p-3 font-semibold text-center">Mục tiêu Tháng 9</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-[#e2e8f0] tabular-nums">
+            <tr>
+              <td class="p-3 font-semibold text-[#0f172a]">Điểm sức khỏe thương hiệu</td>
+              <td class="p-3 text-center font-bold text-[#991b1b]">4.1 / 10</td>
+              <td class="p-3 text-center">5.2 / 10</td>
+              <td class="p-3 text-center font-semibold">6.3 / 10</td>
+              <td class="p-3 text-center font-semibold">7.4 / 10</td>
+              <td class="p-3 text-center font-bold text-[#0f5132]">&gt;= 8.0 / 10</td>
+            </tr>
+            <tr class="bg-[#f8fafc]">
+              <td class="p-3 font-semibold text-[#0f172a]">Lỗi kỹ thuật / chính tả trên web</td>
+              <td class="p-3 text-center text-[#991b1b]">Nhiều (404, sai giá, trang trống)</td>
+              <td class="p-3 text-center font-semibold">0 lỗi nghiêm trọng</td>
+              <td class="p-3 text-center font-semibold">0 lỗi (đủ EN/KO &amp; HTML)</td>
+              <td class="p-3 text-center">Duy trì 0 lỗi</td>
+              <td class="p-3 text-center">Duy trì 0 lỗi</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-semibold text-[#0f172a]">Pháp lý &amp; Đầu mối liên hệ</td>
+              <td class="p-3 text-center text-[#991b1b]">2 công ty trộn, 7+ SĐT, thiếu BCT</td>
+              <td class="p-3 text-center">1 đầu mối + nộp BCT</td>
+              <td class="p-3 text-center">Đủ MST, Lữ hành, huy hiệu BCT</td>
+              <td class="p-3 text-center">Đồng bộ 100% online/offline</td>
+              <td class="p-3 text-center">Chuẩn mực B2B/Quốc tế</td>
+            </tr>
+            <tr class="bg-[#f8fafc]">
+              <td class="p-3 font-semibold text-[#0f172a]">Fanpage Facebook chính</td>
+              <td class="p-3 text-center">3.000 followers (52 reviews)</td>
+              <td class="p-3 text-center">Hợp nhất xong 3 trang</td>
+              <td class="p-3 text-center">3.800+ followers</td>
+              <td class="p-3 text-center">5.500+ followers</td>
+              <td class="p-3 text-center font-bold text-[#0f5132]">8.000+ followers</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-semibold text-[#0f172a]">TikTok @elinkgolf</td>
+              <td class="p-3 text-center">1.010 followers (25-91 view bài mới)</td>
+              <td class="p-3 text-center">Gỡ ghim cũ, sửa bio</td>
+              <td class="p-3 text-center">2.000+ / &gt;=1.500 view TB</td>
+              <td class="p-3 text-center">4.500+ / &gt;=2.500 view TB</td>
+              <td class="p-3 text-center font-bold text-[#0f5132]">8.000+ / &gt;=3.500 view TB</td>
+            </tr>
+            <tr class="bg-[#f8fafc]">
+              <td class="p-3 font-semibold text-[#0f172a]">Khách lưu trữ trên Zalo OA &amp; KakaoTalk</td>
+              <td class="p-3 text-center">Chưa gom về 1 OA</td>
+              <td class="p-3 text-center">Gắn 1 link OA duy nhất</td>
+              <td class="p-3 text-center">&gt;= 500 quan tâm OA</td>
+              <td class="p-3 text-center">&gt;= 1.500 OA + 200 Kakao</td>
+              <td class="p-3 text-center font-bold text-[#0f5132]">&gt;= 3.000 OA + 500 Kakao</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-semibold text-[#0f172a]">Tỷ lệ khách đặt lại lần 2+ (60 ngày)</td>
+              <td class="p-3 text-center">Chưa đo lường</td>
+              <td class="p-3 text-center">Bắt đầu gắn tracking</td>
+              <td class="p-3 text-center">Đo được nền thật</td>
+              <td class="p-3 text-center">&gt;= 25%</td>
+              <td class="p-3 text-center font-bold text-[#0f5132]">&gt;= 30-35%</td>
+            </tr>
+            <tr class="bg-[#f8fafc]">
+              <td class="p-3 font-semibold text-[#0f172a]">Giải đấu B2B &amp; Hợp đồng năm</td>
+              <td class="p-3 text-center">Rời rạc (mới ký KOCHAM)</td>
+              <td class="p-3 text-center">Chốt quy trình B2B</td>
+              <td class="p-3 text-center">Có Media Kit &amp; Web B2B</td>
+              <td class="p-3 text-center">&gt;= 3-5 giải/quý</td>
+              <td class="p-3 text-center font-bold text-[#0f5132]">1 Giải lớn + Retainer năm</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 7. BUDGET ALLOCATION % & GOVERNANCE RHYTHM -->
+    <section id="governance" class="pt-12 reveal-section">
+      <div class="mb-8 space-y-2 max-w-[65ch]">
+        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-[#0f172a]">Phân bổ Ngân sách (%) &amp; Nhịp độ Vận hành</h2>
+        <p class="text-sm sm:text-base text-[#475569]">
+          Ngân sách dịch chuyển dần từ sửa Web &amp; làm Nội dung nền (Quý I) sang đẩy KOC, Ads và Sự kiện thương hiệu (Quý II-III).
+        </p>
+      </div>
+
+      <!-- 3 Phase Budget Split Cards (No filled progress bars) -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5 mb-8">
+        <div class="bg-white border border-[#d9e2dc] rounded-xl p-5">
+          <div class="text-xs font-semibold text-[#92400e]">THÁNG 1-3: CHUẨN HÓA &amp; NỀN TẢNG</div>
+          <h3 class="text-base font-bold text-[#0f172a] mt-1 mb-4">Ưu tiên dọn web &amp; làm video gốc</h3>
+          <div class="space-y-2 text-xs sm:text-sm tabular-nums">
+            <div class="flex justify-between py-1.5 border-b border-[#f1f5f9]"><span>Kỹ thuật Web &amp; SEO</span><strong class="text-[#0f5132]">40%</strong></div>
+            <div class="flex justify-between py-1.5 border-b border-[#f1f5f9]"><span>Thiết kế &amp; Sản xuất Video</span><strong class="text-[#0f5132]">40%</strong></div>
+            <div class="flex justify-between py-1.5 border-b border-[#f1f5f9]"><span>Quà Loyalty &amp; Sự kiện</span><strong>10%</strong></div>
+            <div class="flex justify-between py-1.5 border-b border-[#f1f5f9]"><span>KOC &amp; Đối tác / PR</span><strong>5%</strong></div>
+            <div class="flex justify-between py-1.5"><span>Paid Ads (chỉ test tracking)</span><strong>5%</strong></div>
+          </div>
+        </div>
+
+        <div class="bg-white border border-[#d9e2dc] rounded-xl p-5">
+          <div class="text-xs font-semibold text-[#0f5132]">THÁNG 4-6: TĂNG TỐC NGÁCH &amp; B2B</div>
+          <h3 class="text-base font-bold text-[#0f172a] mt-1 mb-4">Đẩy mạnh khách Hàn, KOC &amp; Search</h3>
+          <div class="space-y-2 text-xs sm:text-sm tabular-nums">
+            <div class="flex justify-between py-1.5 border-b border-[#f1f5f9]"><span>Thiết kế &amp; Sản xuất Video</span><strong class="text-[#0f5132]">30%</strong></div>
+            <div class="flex justify-between py-1.5 border-b border-[#f1f5f9]"><span>Paid Ads (Search + KOCHAM)</span><strong class="text-[#0f5132]">25%</strong></div>
+            <div class="flex justify-between py-1.5 border-b border-[#f1f5f9]"><span>KOC &amp; Đối tác / PR</span><strong>20%</strong></div>
+            <div class="flex justify-between py-1.5 border-b border-[#f1f5f9]"><span>Kỹ thuật Web &amp; SEO</span><strong>15%</strong></div>
+            <div class="flex justify-between py-1.5"><span>Quà Loyalty &amp; Sự kiện</span><strong>10%</strong></div>
+          </div>
+        </div>
+
+        <div class="bg-[#eaf3ed] border border-[#a7d7b8] rounded-xl p-5">
+          <div class="text-xs font-semibold text-[#0f5132]">THÁNG 7-9: MỞ RỘNG &amp; SỰ KIỆN LỚN</div>
+          <h3 class="text-base font-bold text-[#0f172a] mt-1 mb-4">Scale Ads đa ngôn ngữ &amp; Giải riêng</h3>
+          <div class="space-y-2 text-xs sm:text-sm tabular-nums">
+            <div class="flex justify-between py-1.5 border-b border-[#cde0d1]"><span>Paid Ads (Scale + Retarget)</span><strong class="text-[#0f5132]">30%</strong></div>
+            <div class="flex justify-between py-1.5 border-b border-[#cde0d1]"><span>Giải Invitational &amp; Quà tặng</span><strong class="text-[#0f5132]">25%</strong></div>
+            <div class="flex justify-between py-1.5 border-b border-[#cde0d1]"><span>Thiết kế &amp; Sản xuất Video</span><strong>20%</strong></div>
+            <div class="flex justify-between py-1.5 border-b border-[#cde0d1]"><span>KOC &amp; Đối tác / PR</span><strong>15%</strong></div>
+            <div class="flex justify-between py-1.5"><span>Kỹ thuật Web &amp; SEO</span><strong>10%</strong></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4-Card Governance Rhythm -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="bg-white border border-[#d9e2dc] rounded-xl p-4">
+          <div class="text-xs font-mono font-bold text-[#0f5132]">HÀNG TUẦN (THỨ HAI, 30P)</div>
+          <p class="mt-2 text-xs text-[#475569] leading-relaxed">MKT Lead + Sales Lead + Content: Chốt bảng giá tuần mới, đẩy khung giờ vàng/đèn đêm còn trống và rà soát phản hồi trên Zalo OA/KakaoTalk.</p>
+        </div>
+        <div class="bg-white border border-[#d9e2dc] rounded-xl p-4">
+          <div class="text-xs font-mono font-bold text-[#0f5132]">MỖI 2 TUẦN (THỨ SÁU, 45P)</div>
+          <p class="mt-2 text-xs text-[#475569] leading-relaxed">MKT Team + Designer: Nghiệm thu chất lượng video TikTok, tỷ lệ bấm form từ bài viết Facebook/SEO và kiểm tra đúng chuẩn Brand Book.</p>
+        </div>
+        <div class="bg-white border border-[#d9e2dc] rounded-xl p-4">
+          <div class="text-xs font-mono font-bold text-[#0f5132]">HÀNG THÁNG (NGÀY 01)</div>
+          <p class="mt-2 text-xs text-[#475569] leading-relaxed">BOD + MKT Lead + Sales Lead: Đối chiếu số liệu GA4, chi phí/đơn (CPL/CPA), doanh thu thực tế từ từng kênh và lấp danh mục sản phẩm còn thiếu.</p>
+        </div>
+        <div class="bg-white border border-[#d9e2dc] rounded-xl p-4">
+          <div class="text-xs font-mono font-bold text-[#0f5132]">HÀNG QUÝ (CUỐI T3, T6, T9)</div>
+          <p class="mt-2 text-xs text-[#475569] leading-relaxed">Toàn bộ quản lý: Chấm lại Điểm Sức khỏe Thương hiệu và ghi nhận bài học thực chiến vào tệp Product Marketing Context để tối ưu quý sau.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="mt-12 pt-6 border-t border-[#d9e2dc] text-xs text-[#475569] space-y-1.5">
+      <div class="font-semibold text-[#0f172a]">Ghi chú tài liệu gốc (Lập ngày 17/12/2026)</div>
+      <p>Nội dung được hệ thống hóa từ Báo cáo Kiểm toán Toàn diện Elink Golf (15/12/2026) và Tài liệu Product Marketing Context v1. Mọi chỉ số tương lai từ Tháng 1 đến Tháng 9 là mục tiêu đề xuất phục vụ điều hành và phân công nhân sự.</p>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      // 1. Mindmap Data & Interactions
+      var mmData = {
+        root: {
+          tag: "NÚT ĐANG CHỌN: TOÀN CẢNH KẾ HOẠCH 9 THÁNG",
+          title: "Lộ trình đưa ElinkGolf từ 4.1/10 lên >= 8.0/10 trong 17 bước cụ thể",
+          body: "30 ngày đầu dọn dẹp 7+ số điện thoại, 3 trang Facebook và lỗi web; Tháng 2-3 làm bộ lọc sân, bảng giá HTML, đa ngôn ngữ Anh/Hàn, video TikTok; Tháng 4-6 đẩy khách Hàn (KOCHAM) và giải đấu B2B; Tháng 7-9 tổ chức giải riêng và tự động hóa CRM.",
+          link: "#roadmap"
+        },
+        b1: {
+          tag: "NHÁNH 1: CHUẨN HÓA THƯƠNG HIỆU",
+          title: "Quy hoạch lại thành 1 Thương hiệu Mẹ và 1 Đầu mối liên hệ",
+          body: "Chấm dứt tình trạng trộn lẫn tên gọi, 2 công ty, 2 tên miền và 7+ số hotline. Mọi kênh từ website đến TikTok chỉ trỏ về elinkgolf.vn, cặp hotline 058 777 1988 / 058 901 1988, email booking@elinkgolf.vn và 1 Zalo OA.",
+          link: "#brand"
+        },
+        b1_1: {
+          tag: "NHÁNH 1.1: KIẾN TRÚC DỊCH VỤ",
+          title: "1 Thương hiệu Mẹ ElinkGolf + 3 Mảng: Booking, Travel, Events",
+          body: "Thống nhất cách viết ElinkGolf trên toàn hệ thống. Ba dòng dịch vụ rõ vai trò: ElinkGolf Booking (tee-time toàn quốc & Bangkok), ElinkGolf Travel (Tour/Stay & Play/Khách sạn), ElinkGolf Events (giải đấu B2B & KOCHAM).",
+          link: "#brand"
+        },
+        b1_2: {
+          tag: "NHÁNH 1.2: PHÁP LÝ MINH BẠCH",
+          title: "Giải thích rõ 2 pháp nhân & nộp thông báo Bộ Công Thương",
+          body: "Công khai trên Footer & trang Giới thiệu: Thương hiệu ElinkGolf vận hành bởi Công ty TNHH Thể thao và Du lịch Toàn Cầu (MST 0111193445), kế thừa nền tảng E-Linkgolf từ 2019 (MST 0109025330), kèm giấy phép lữ hành & BCT.",
+          link: "#brand"
+        },
+        b1_3: {
+          tag: "NHÁNH 1.3: GOM KÊNH SỐ",
+          title: "Chuyển hướng golftravel.vn, gộp 3 trang FB về 1 trục chính",
+          body: "Redirect 301 golftravel.vn về elinkgolf.vn; giữ /Elinkgolftravel làm Fanpage chính; gộp trang .0589011988; đổi trang 61561891258249 thành Group cộng đồng hoặc Page Events sạch; gom khách về 1 Zalo OA & KakaoTalk Channel.",
+          link: "#brand"
+        },
+        b2: {
+          tag: "NHÁNH 2: ĐỘI NGŨ & MA TRẬN RACI",
+          title: "Phân rõ 6 vai trò: Làm chính (R), Duyệt cuối (A), Phối hợp (C)",
+          body: "Phù hợp team 4-6 người kiêm nhiệm gọn: BOD, Marketing Lead, Content & Social, Designer (có thể thuê ngoài), Web/Tech/SEO (có thể thuê gói retainer Tháng 1-3) và Sales/CSKH Lead.",
+          link: "#team"
+        },
+        b2_1: {
+          tag: "NHÁNH 2.1: QUẢN TRỊ & ĐIỀU PHỐI",
+          title: "BOD duyệt định vị & ngân sách | MKT Lead giữ nhịp toàn dự án",
+          body: "BOD chịu trách nhiệm duyệt cuối (A) về pháp lý, Brand Book, hợp tác KOCHAM, giải đấu và ngân sách. Marketing Lead trực tiếp điều phối (R) tiến độ, đo lường GA4/KPI và kiểm duyệt chất lượng đầu ra.",
+          link: "#team"
+        },
+        b2_2: {
+          tag: "NHÁNH 2.2: SẢN XUẤT & KỸ THUẬT",
+          title: "Content viết SEO & quay TikTok | Designer làm mẫu | Web sửa lỗi",
+          body: "Designer chuẩn hóa 6 mẫu Canva/Figma và Media Kit. Web Tech sửa lỗi 404, mobile, bộ lọc 64 sân và bản tiếng Anh/Hàn. Content chạy đều 3 video TikTok/tuần, 4-5 bài Facebook và 3 bài SEO.",
+          link: "#team"
+        },
+        b2_3: {
+          tag: "NHÁNH 2.3: PHỐI HỢP BÁN HÀNG",
+          title: "Sales & CSKH cấp bảng giá chuẩn hàng tuần & chốt đơn 5 phút",
+          body: "Sales cung cấp bảng giá chuẩn, hình ảnh sân/giải đấu thực tế cho Marketing; trực Zalo OA và KakaoTalk phản hồi khách trong 5 phút và triển khai tư vấn ngách Hàn Quốc.",
+          link: "#team"
+        },
+        b3: {
+          tag: "NHÁNH 3: GIAI ĐOẠN 1 & 2 (THÁNG 1 ĐẾN THÁNG 3)",
+          title: "Bước 1.1 đến Bước 8: Dọn dẹp toàn diện, nâng cấp Web & bật cỗ máy nội dung",
+          body: "Hoàn tất sửa lỗi web và gộp kênh ngay trong Tháng 1; sang Tháng 2-3 tung bộ nhận diện chuẩn, bộ lọc sân, form báo giá 5 phút, bảng giá HTML, bản tiếng Anh/Hàn thật và nhịp video TikTok mới.",
+          link: "#roadmap"
+        },
+        b3_1: {
+          tag: "BƯỚC 1.1 - 4.1 (THÁNG 1)",
+          title: "Tháng 1: Sửa sạch 404, sai giá, hiển thị Mobile & gắn GA4/Pixel",
+          body: "Sửa sai chính tả elinkgolfl.vn/Gofl, lệch giá Tuần Châu và Combo Hà Nội, bổ sung trang trống /ve-chung-toi và /dat-tee-time, gỡ ghim bảng giá tháng 5 trên TikTok và gắn GA4/Meta/TikTok Pixel.",
+          link: "#roadmap"
+        },
+        b3_2: {
+          tag: "BƯỚC 5 - 7 (THÁNG 2)",
+          title: "Tháng 2: 6 bộ Template thiết kế, Bộ lọc 64 sân & Bảng giá chữ HTML",
+          body: "Thay giỏ hàng WooCommerce bị lỗi bằng nút Đặt Tee-time / Báo giá 5 phút; thêm lọc Miền/Tỉnh/Giá/Đèn đêm; chuyển bảng giá ảnh PNG sang thẻ table HTML để Google đọc và khách dễ tra trên điện thoại.",
+          link: "#roadmap"
+        },
+        b3_3: {
+          tag: "BƯỚC 7 - 8 (THÁNG 3)",
+          title: "Tháng 3: Bản /en/ và /ko/ chạy mượt + 3 video TikTok/tuần",
+          body: "Thay GTranslate hỏng bằng đa ngôn ngữ thật (Anh & Hàn). Dừng đăng ảnh bảng giá tĩnh lên TikTok; chuyển sang quay video 60s review sân, săn giờ vàng/đèn đêm, hậu trường giải đấu và mẹo golf.",
+          link: "#roadmap"
+        },
+        b4: {
+          tag: "NHÁNH 4: GIAI ĐOẠN 3 (THÁNG 4 ĐẾN THÁNG 6)",
+          title: "Bước 9 đến Bước 12: Tấn công ngách Hàn Quốc, Giải B2B & Khách quay lại",
+          body: "Khi web và thương hiệu đã sạch, Quý II tập trung kiếm doanh thu từ các mảng biên lợi nhuận cao: giải đấu doanh nghiệp, cộng đồng KOCHAM, Tour Outbound Bangkok và giữ chân nhóm Flight 4.",
+          link: "#roadmap"
+        },
+        b4_1: {
+          tag: "BƯỚC 9 & 10 (THÁNG 4-5)",
+          title: "Hồ sơ giải đấu B2B (Media Kit) & Kênh KakaoTalk cho khách Hàn",
+          body: "Xây trang giải đấu với 3-5 dự án thực tế + file PDF song ngữ Việt-Anh/Hàn. Lập KakaoTalk Channel chính thức, gửi bảng giá song ngữ 2 tuần/lần qua mạng lưới KOCHAM tại Hà Nội, Bắc Ninh, Hải Phòng, Bình Dương.",
+          link: "#roadmap"
+        },
+        b4_2: {
+          tag: "BƯỚC 11 (THÁNG 5)",
+          title: "Lấp đầy 5-8 Tour Outbound (14 sân Bangkok) & 20-30 Khách sạn",
+          body: "Tận dụng mạng lưới 14 sân Bangkok đóng gói thành tour 4N3Đ/5N4Đ hoàn chỉnh lịch trình từng ngày; cập nhật 20-30 khách sạn đối tác cạnh sân golf để xóa các danh mục trống trên web.",
+          link: "#roadmap"
+        },
+        b4_3: {
+          tag: "BƯỚC 12 (THÁNG 5-6)",
+          title: "Zalo OA Loyalty nhóm Flight 4, thuê 3-5 KOC & chạy thử Search Ads",
+          body: "Gửi tin ưu đãi giờ vàng thứ 3 hàng tuần trên Zalo OA, tặng phụ kiện logo ElinkGolf cho nhóm 4 người đặt từ lần 2. Thuê KOC gắn mã ưu đãi đo hiệu quả và chạy thử Google Search từ khóa đặt sân.",
+          link: "#roadmap"
+        },
+        b5: {
+          tag: "NHÁNH 5: GIAI ĐOẠN 4 (THÁNG 7 ĐẾN THÁNG 9)",
+          title: "Bước 13 đến Bước 17: Khẳng định thương hiệu & Doanh thu lặp lại",
+          body: "Quý III đưa ElinkGolf lên tầm thương hiệu dẫn dắt ngách bằng giải đấu mang tên mình, hợp đồng doanh nghiệp theo năm, hệ thống CRM tự động chăm sóc khách và kiểm toán lại vào cuối Tháng 9.",
+          link: "#roadmap"
+        },
+        b5_1: {
+          tag: "BƯỚC 13 (THÁNG 7)",
+          title: "Tổ chức Giải ElinkGolf Invitational / ElinkGolf x KOCHAM Cup",
+          body: "Quy mô 100-144 golfer kết hợp VIP và doanh nghiệp (có đồng tài trợ) để vừa chốt khách B2B, vừa tạo kho ảnh/video cao cấp và phủ 3-5 bài PR trên báo chí chuyên ngành golf/doanh nhân.",
+          link: "#roadmap"
+        },
+        b5_2: {
+          tag: "BƯỚC 14 & 15 (THÁNG 7-8)",
+          title: "Gói hợp đồng năm (Corporate Retainer) & CRM phân hạng khách hàng",
+          body: "Bán gói hạn mức đặt sân + outing năm cho ngân hàng/FDI xuất hóa đơn tổng hàng tháng. Gom toàn bộ dữ liệu Form, Zalo, KakaoTalk vào CRM (Silver/Gold/VIP) để gửi ưu đãi tự động.",
+          link: "#roadmap"
+        },
+        b5_3: {
+          tag: "BƯỚC 16 & 17 (THÁNG 8-9)",
+          title: "Mở rộng Ads 3 ngôn ngữ, Giới thiệu bạn & Kiểm toán lại lần 2",
+          body: "Scale Google Search Việt-Anh-Hàn, chạy Retargeting video trên Meta/TikTok, thưởng nhóm Flight 4 giới thiệu bạn mới và chấm lại 5 trụ cột cuối Tháng 9 (mục tiêu >= 8.0/10).",
+          link: "#roadmap"
+        },
+        b6: {
+          tag: "NHÁNH 6: KPI, NGÂN SÁCH & NHỊP VẬN HÀNH",
+          title: "Đo lường minh bạch qua 4 cột mốc & họp rà soát đúng lịch",
+          body: "Theo dõi sát 8 chỉ số KPI ở Tháng 1, 3, 6, 9; dịch chuyển ngân sách hợp lý theo từng giai đoạn và duy trì lịch họp tuần/2 tuần/tháng/quý giữa Marketing và Sales.",
+          link: "#kpi"
+        },
+        b6_1: {
+          tag: "NHÁNH 6.1: MỤC TIÊU THÁNG 9",
+          title: "8.000+ FB | 8.000+ TikTok | 3.000+ Zalo OA | >= 30% khách đặt lại",
+          body: "Nâng Fanpage chính từ 3.000 lên 8.000+ followers; TikTok từ 1.010 lên 8.000+ followers (view TB >= 3.500); tệp Zalo OA đạt >= 3.000 và 500 KakaoTalk; tỷ lệ đặt lại trong 60 ngày đạt 30-35%.",
+          link: "#kpi"
+        },
+        b6_2: {
+          tag: "NHÁNH 6.2: CƠ CẤU NGÂN SÁCH (%)",
+          title: "T1-3 dồn 80% vào Web & Content | T4-9 dồn 45-55% vào Ads, KOC & Giải",
+          body: "Giai đoạn 1-3: 40% Web/SEO, 40% Design/Video, chỉ 5% Ads test. Giai đoạn 4-6: 25% Ads, 20% KOC/PR. Giai đoạn 7-9: 30% Ads Scale, 25% Giải Invitational & Quà Loyalty.",
+          link: "#governance"
+        },
+        b6_3: {
+          tag: "NHÁNH 6.3: NHỊP HỌP QUẢN TRỊ",
+          title: "Họp tuần 30p chốt giá | 2 tuần duyệt clip | Tháng soát đơn | Quý tổng kết",
+          body: "Thứ Hai hàng tuần chốt giá ưu đãi & khung giờ cần đẩy; Thứ Sáu cách tuần duyệt chất lượng video & chuẩn Brand Book; Ngày 01 hàng tháng đối chiếu GA4 & doanh thu; cuối quý cập nhật tài liệu chiến lược.",
+          link: "#governance"
+        }
+      };
+
+      var mmNodes = document.querySelectorAll(".mm-node");
+      var mmBranches = document.querySelectorAll(".mm-branch");
+      var clusterBtns = document.querySelectorAll(".mm-cluster-btn");
+      var infoTag = document.getElementById("mm-info-tag");
+      var infoTitle = document.getElementById("mm-info-title");
+      var infoBody = document.getElementById("mm-info-body");
+      var infoLink = document.getElementById("mm-info-link");
+
+      var clusterMap = {
+        all: ["all", "b1", "b2", "b3", "b4", "b5", "b6"],
+        foundation: ["all", "b1", "b2"],
+        phase123: ["all", "b3", "b4"],
+        phase4kpi: ["all", "b5", "b6"]
+      };
+
+      function setCluster(key) {
+        var allowed = clusterMap[key] || clusterMap.all;
+        mmNodes.forEach(function (el) {
+          var br = el.getAttribute("data-branch");
+          el.classList.toggle("mm-dim", allowed.indexOf(br) === -1);
+        });
+        mmBranches.forEach(function (el) {
+          var br = el.getAttribute("data-branch");
+          el.classList.toggle("mm-dim", allowed.indexOf(br) === -1);
+        });
+      }
+
+      clusterBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var key = btn.getAttribute("data-cluster");
+          clusterBtns.forEach(function (b) {
+            var act = b === btn;
+            b.className = act
+              ? "mm-cluster-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium bg-[#0f5132] text-white cursor-pointer"
+              : "mm-cluster-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium bg-white border border-[#d9e2dc] text-[#334155] hover:border-[#0f5132] cursor-pointer";
+          });
+          setCluster(key);
+        });
+      });
+
+      mmNodes.forEach(function (node) {
+        node.addEventListener("click", function () {
+          var nid = node.getAttribute("data-node");
+          var br = node.getAttribute("data-branch");
+          var item = mmData[nid];
+          if (item) {
+            infoTag.textContent = item.tag;
+            infoTitle.textContent = item.title;
+            infoBody.textContent = item.body;
+            infoLink.setAttribute("href", item.link);
+          }
+          if (br !== "all") {
+            mmNodes.forEach(function (el) {
+              var b = el.getAttribute("data-branch");
+              el.classList.toggle("mm-dim", b !== "all" && b !== br);
+            });
+            mmBranches.forEach(function (el) {
+              el.classList.toggle("mm-dim", el.getAttribute("data-branch") !== br);
+            });
+          } else {
+            setCluster("all");
+          }
+        });
+      });
+
+      // Mindmap Zoom
+      var zoomWrap = document.getElementById("mm-zoom-wrap");
+      var zoomLabel = document.getElementById("mm-zoom-label");
+      var zoom = 100;
+      function applyZoom() {
+        zoomLabel.textContent = zoom + "%";
+        zoomWrap.style.width = zoom + "%";
+      }
+      document.getElementById("mm-zoom-in").addEventListener("click", function () {
+        if (zoom < 140) { zoom += 20; applyZoom(); }
+      });
+      document.getElementById("mm-zoom-out").addEventListener("click", function () {
+        if (zoom > 80) { zoom -= 20; applyZoom(); }
+      });
+      document.getElementById("mm-zoom-reset").addEventListener("click", function () {
+        zoom = 100; applyZoom(); setCluster("all");
+        clusterBtns.forEach(function (b, idx) {
+          b.className = idx === 0
+            ? "mm-cluster-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium bg-[#0f5132] text-white cursor-pointer"
+            : "mm-cluster-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium bg-white border border-[#d9e2dc] text-[#334155] hover:border-[#0f5132] cursor-pointer";
+        });
+      });
+
+      // 2. RACI Role Highlighter
+      var roleInfo = {
+        all: {
+          title: "Toàn cảnh 6 vai trò (Co gọn được cho team 4-6 người):",
+          desc: " BOD duyệt định vị và ngân sách; Marketing Lead điều phối Brand Book, KPI và Ads; Content & Social làm bài SEO, Facebook và 3 video TikTok/tuần; Designer làm Brand Kit & Media Kit (có thể thuê ngoài theo tháng); Web/Tech sửa lỗi và nâng cấp Web (có thể thuê retainer Tháng 1-3); Sales cấp giá chuẩn và phản hồi Zalo/KakaoTalk trong 5 phút."
+        },
+        bod: {
+          title: "BOD / Giám đốc điều hành:",
+          desc: " Phê duyệt cuối (A) cho Brand Book, pháp nhân, giấy phép lữ hành/BCT, ngân sách và hợp tác cấp cao. Trực tiếp cùng đội ngũ mở rộng gói Corporate Retainer và giải đấu ElinkGolf Invitational ở Tháng 7-9."
+        },
+        mkt: {
+          title: "Marketing Lead / Brand Manager:",
+          desc: " Làm chính (R) Brand Book 1 trang, chiến dịch KOCHAM, KOC, Paid Ads và kiểm toán lần 2; giữ quyền duyệt chất lượng (A) đối với sửa lỗi Web, bảng giá HTML, nội dung Facebook và video TikTok."
+        },
+        content: {
+          title: "Content & Social Executive:",
+          desc: " Làm chính (R) tái cấu trúc 3 Facebook, dọn bio TikTok, viết bài SEO Tour/Khách sạn, duy trì 3 video TikTok/tuần + 4-5 bài Facebook/tuần và phối hợp sản xuất tư liệu giải đấu."
+        },
+        design: {
+          title: "Designer / Visual Specialist:",
+          desc: " Làm chính (R) 6 bộ Template thương hiệu và Media Kit B2B song ngữ; phối hợp sửa ảnh banner trang chủ, cover Facebook đồng bộ và ấn phẩm cho chiến dịch Hàn Quốc / giải đấu."
+        },
+        web: {
+          title: "Web / Tech / SEO Specialist:",
+          desc: " Làm chính (R) sửa lỗi 404, sai giá, giao diện mobile, gắn GA4/Pixel, redirect 301 golftravel.vn, làm bộ lọc 64+ sân, form 5 phút, chuyển bảng giá sang HTML, cài đa ngôn ngữ thật (/en/, /ko/) và kết nối CRM."
+        },
+        sales: {
+          title: "Sales / Booking & CSKH Lead:",
+          desc: " Làm chính (R) tư vấn ngách Hàn Quốc qua KakaoTalk, đồng chủ trì gói doanh nghiệp & CRM tự động; phối hợp (C) cấp bảng giá hàng tuần, cung cấp ảnh thực tế giải đấu và trực Zalo OA 5 phút."
+        }
+      };
+
+      var raciBtns = document.querySelectorAll(".raci-btn");
+      var raciCols = document.querySelectorAll(".raci-col");
+      var roleTitle = document.getElementById("role-summary-title");
+      var roleDesc = document.getElementById("role-summary-desc");
+
+      raciBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var role = btn.getAttribute("data-role");
+          raciBtns.forEach(function (b) {
+            var act = b === btn;
+            b.className = act
+              ? "raci-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-[#0f5132] text-white cursor-pointer"
+              : "raci-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-white border border-[#d9e2dc] text-[#334155] cursor-pointer";
+          });
+          if (roleInfo[role]) {
+            roleTitle.textContent = roleInfo[role].title;
+            roleDesc.textContent = roleInfo[role].desc;
+          }
+          raciCols.forEach(function (cell) {
+            var col = cell.getAttribute("data-col");
+            if (role === "all") {
+              cell.style.opacity = "1";
+              cell.style.backgroundColor = "";
+            } else if (col === role) {
+              cell.style.opacity = "1";
+              if (cell.tagName === "TD") cell.style.backgroundColor = "#eaf3ed";
+            } else {
+              cell.style.opacity = "0.28";
+              if (cell.tagName === "TD") cell.style.backgroundColor = "";
+            }
+          });
+        });
+      });
+
+      // 3. Dual Roadmap Filter (Stage + Owner)
+      var stageBtns = document.querySelectorAll(".stage-btn");
+      var ownerSelect = document.getElementById("owner-filter");
+      var roadmapCards = document.querySelectorAll(".roadmap-card");
+      var roadmapEmpty = document.getElementById("roadmap-empty");
+      var currentStage = "all";
+
+      function filterRoadmap() {
+        var owner = ownerSelect.value;
+        var visible = 0;
+        roadmapCards.forEach(function (card) {
+          var st = card.getAttribute("data-stage");
+          var owners = (card.getAttribute("data-owners") || "").split(" ");
+          var matchStage = (currentStage === "all" || st === currentStage);
+          var matchOwner = (owner === "all" || owners.indexOf(owner) !== -1);
+          var show = matchStage && matchOwner;
+          card.style.display = show ? "flex" : "none";
+          if (show) visible++;
+        });
+        roadmapEmpty.classList.toggle("hidden", visible > 0);
+      }
+
+      stageBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          currentStage = btn.getAttribute("data-stage");
+          stageBtns.forEach(function (b) {
+            var act = b === btn;
+            b.className = act
+              ? "stage-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium bg-[#0f5132] text-white cursor-pointer"
+              : "stage-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium bg-white border border-[#d9e2dc] text-[#334155] hover:border-[#0f5132] cursor-pointer";
+          });
+          filterRoadmap();
+        });
+      });
+      ownerSelect.addEventListener("change", filterRoadmap);
+
+      // 4. KPI Milestone Trajectory Selector
+      var msData = {
+        m0: {
+          tag: "MỐC ĐANG XEM: HIỆN TRẠNG 12/2026 (4.1 / 10)",
+          title: "Nền tảng cung ứng tốt, bị trừ điểm vì phân mảnh & lỗi web",
+          web: "4.0", brand: "3.5", social: "4.5", seo: "5.0", trust: "3.5",
+          note: "Chưa có bộ lọc sân, trang /dat-tee-time và /ve-chung-toi trống, 7+ số hotline, 3 trang FB rời rạc, thiếu MST và Bộ Công Thương."
+        },
+        m3: {
+          tag: "MỐC ĐANG XEM: MỤC TIÊU CUỐI THÁNG 3 (6.3 / 10)",
+          title: "Sạch toàn bộ lỗi, thống nhất Brand Kit & bật cỗ máy nội dung",
+          web: "6.5", brand: "7.0", social: "6.0", seo: "6.2", trust: "6.0",
+          note: "Hoàn thành Bước 1.1 đến Bước 8: 0 lỗi web, bộ lọc 64+ sân, form 5 phút, bảng giá HTML, bản Anh/Hàn thật và 3 video TikTok/tuần."
+        },
+        m6: {
+          tag: "MỐC ĐANG XEM: MỤC TIÊU CUỐI THÁNG 6 (7.4 / 10)",
+          title: "Bứt tốc ngách Hàn Quốc (KOCHAM), Giải B2B & Khách quay lại",
+          web: "7.5", brand: "8.0", social: "7.2", seo: "7.3", trust: "7.0",
+          note: "Hoàn thành Bước 9 đến Bước 12: Media Kit B2B, KakaoTalk Channel, 5-8 Tour Outbound thật, Zalo Loyalty Flight 4 và Search Ads."
+        },
+        m9: {
+          tag: "MỐC ĐANG XEM: MỤC TIÊU CUỐI THÁNG 9 (8.0 / 10)",
+          title: "Khẳng định thương hiệu & doanh thu lặp lại",
+          web: "8.0", brand: "8.5", social: "7.8", seo: "8.0", trust: "7.8",
+          note: "Hoàn thành Bước 13 đến Bước 17: Giải đấu ElinkGolf x KOCHAM Cup, gói Corporate Retainer, CRM tự động hóa và kiểm toán lần 2."
+        }
+      };
+
+      var kpiNodes = document.querySelectorAll(".kpi-node");
+      kpiNodes.forEach(function (node) {
+        node.addEventListener("click", function () {
+          var d = msData[node.getAttribute("data-ms")];
+          if (!d) return;
+          document.getElementById("ms-tag").textContent = d.tag;
+          document.getElementById("ms-title").textContent = d.title;
+          document.getElementById("ms-web").textContent = d.web;
+          document.getElementById("ms-brand").textContent = d.brand;
+          document.getElementById("ms-social").textContent = d.social;
+          document.getElementById("ms-seo").textContent = d.seo;
+          document.getElementById("ms-trust").textContent = d.trust;
+          document.getElementById("ms-note").textContent = d.note;
+        });
+      });
+
+      // 5. IntersectionObserver Reveal (zero window scroll listener)
+      var sections = document.querySelectorAll(".reveal-section");
+      if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+              io.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08 });
+        sections.forEach(function (s) { io.observe(s); });
+      } else {
+        sections.forEach(function (s) { s.classList.add("is-visible"); });
+      }
+    })();
+  </script>
+</body>
+</html>
